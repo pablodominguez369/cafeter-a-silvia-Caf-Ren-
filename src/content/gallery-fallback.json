@@ -279,7 +279,7 @@
     "image_path": "/images/cafe/vitrina-postres.jpg",
     "category": "products",
     "width": 1012,
-    "height": 1800,
+    "height": 936,
     "gallery_image_translations": [
       {
         "locale": "es",
@@ -454,7 +454,7 @@
     "image_path": "/images/cafe/profiteroles.jpg",
     "category": "products",
     "width": 900,
-    "height": 1600,
+    "height": 1280,
     "gallery_image_translations": [
       {
         "locale": "es",
@@ -729,7 +729,7 @@
     "image_path": "/images/cafe/cafe-brule.jpg",
     "category": "drinks",
     "width": 1200,
-    "height": 1600,
+    "height": 928,
     "gallery_image_translations": [
       {
         "locale": "es",
@@ -878,8 +878,8 @@
     "id": "5e761e60-d86f-5bce-8f51-65091282169e",
     "image_path": "/images/cafe/tostada-tomate.jpg",
     "category": "breakfast",
-    "width": 900,
-    "height": 1600,
+    "width": 756,
+    "height": 1072,
     "gallery_image_translations": [
       {
         "locale": "es",

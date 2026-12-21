@@ -28,6 +28,13 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
   return buildPageMetadata({ locale: locale as Locale, href: "/", titleKey: "homeTitle", descriptionKey: "homeDescription" });
 }
 
+/** Fairy-light sparkles over the hero photo: [left %, top %, delay s]. */
+const HERO_TWINKLES: [number, number, number][] = [
+  [8, 57, 0], [17, 59, 1.1], [27, 56, 0.4], [37, 58, 1.8], [47, 57, 0.9],
+  [57, 58, 2.3], [66, 56, 0.2], [75, 58, 1.5], [85, 57, 0.7], [92, 60, 2.0],
+  [6, 66, 1.3], [94, 67, 0.5],
+];
+
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -86,6 +93,15 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
                 className="animate-slow-zoom object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-olive-950/35 via-transparent to-transparent" />
+              <div aria-hidden className="pointer-events-none absolute inset-0">
+                {HERO_TWINKLES.map(([x, y, delay], i) => (
+                  <span
+                    key={i}
+                    className="twinkle"
+                    style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${delay}s` }}
+                  />
+                ))}
+              </div>
             </div>
             <div className="absolute -bottom-6 left-0 hidden w-44 animate-float overflow-hidden rounded-2xl border-4 border-cream-50 shadow-lift [animation-delay:-2s] sm:block lg:-left-10 lg:w-52">
               <Image
@@ -107,6 +123,26 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </div>
         </div>
       </section>
+
+      {/* --------------------------------------------------------------- MARQUEE */}
+      <div aria-hidden className="marquee overflow-hidden border-y border-gold-400/25 bg-olive-950 py-4 text-cream-50">
+        <div className="marquee-track flex w-max items-center">
+          {Array.from({ length: 2 }, (_, copy) => (
+            <div key={copy} className="flex shrink-0 items-center">
+              {Array.from({ length: 4 }, (_, i) => (
+                <span key={i} className="flex items-center gap-8 pr-8">
+                  <span className="eyebrow text-3xl text-gold-300">Café René</span>
+                  <span className="text-gold-400">✦</span>
+                  <span className="text-xs font-semibold uppercase tracking-[0.3em]">{t("Common.tagline")}</span>
+                  <span className="text-gold-400">✦</span>
+                  <span className="text-xs font-semibold uppercase tracking-[0.3em]">Burgos</span>
+                  <span className="text-gold-400">✦</span>
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
 
       {/* ----------------------------------------------------------------- INTRO */}
       <section className="bg-cream-100 py-24 lg:py-32">

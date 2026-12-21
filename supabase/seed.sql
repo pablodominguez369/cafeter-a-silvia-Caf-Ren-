@@ -912,14 +912,14 @@ insert into public.gallery_images (id, image_path, category, width, height, sort
   ('cead5592-a893-43aa-9bdb-fc355eccbc87', '/images/cafe/pasteles-surtidos.jpg', 'products', 1350, 1800, 90),
   ('02170931-43e4-4b6a-aadd-4d9feac06999', '/images/cafe/tarta-chocolate.jpg', 'products', 1200, 1600, 100),
   ('95066a19-9685-43c2-89f7-965acac9c447', '/images/cafe/postre-manzana.jpg', 'products', 1350, 1800, 110),
-  ('c743170c-d2c5-4486-bf9f-0c17497ba6cd', '/images/cafe/vitrina-postres.jpg', 'products', 1012, 1800, 120),
+  ('c743170c-d2c5-4486-bf9f-0c17497ba6cd', '/images/cafe/vitrina-postres.jpg', 'products', 1012, 936, 120),
   ('86c645f3-05e9-5aab-945a-b750e215e8ad', '/images/cafe/pastel-mango-eiffel.jpg', 'products', 1200, 1600, 130),
   ('3a203f5b-058f-551d-9684-8a6527aa5195', '/images/cafe/pasteles-franceses-trio.jpg', 'products', 1200, 1600, 140),
   ('2b396dcf-ce52-5c58-a73e-e482b69fb03f', '/images/cafe/pastel-frambuesa.jpg', 'products', 1200, 1600, 150),
   ('286db3b7-3cb8-5f6f-af8a-eeaafad4b661', '/images/cafe/amour.jpg', 'products', 1600, 1200, 160),
   ('8c4d6697-3fb7-527a-8e0b-337156005e25', '/images/cafe/eclair.jpg', 'products', 900, 1600, 170),
   ('c0efec24-f151-5c34-b261-7d8f0b8e3949', '/images/cafe/fondant-nutella.jpg', 'products', 1600, 1200, 180),
-  ('b322e358-8c59-5ab6-a181-7129c401948b', '/images/cafe/profiteroles.jpg', 'products', 900, 1600, 190),
+  ('b322e358-8c59-5ab6-a181-7129c401948b', '/images/cafe/profiteroles.jpg', 'products', 900, 1280, 190),
   ('342abc62-5225-5f12-8d92-0fb8ed02fc78', '/images/cafe/red-velvet.jpg', 'products', 1200, 1600, 200),
   ('29cde625-2346-5a39-b358-b6ef4acc671d', '/images/cafe/tarta-pistacho.jpg', 'products', 1200, 1600, 210),
   ('d6be87bc-037f-5ca5-a100-250ec5ba7069', '/images/cafe/tartaleta-frambuesa.jpg', 'products', 1200, 1600, 220),
@@ -930,13 +930,13 @@ insert into public.gallery_images (id, image_path, category, width, height, sort
   ('a46b716e-0dd1-4cc5-aad9-685022685b54', '/images/cafe/matcha-frutos-rojos.jpg', 'drinks', 1350, 1800, 270),
   ('34d71c5a-0997-47bc-a6d6-3ad1e173f2e6', '/images/cafe/latte-art-vitrina.jpg', 'drinks', 1350, 1800, 280),
   ('57d936a1-3a9b-4f2d-bb2d-e58e8a5ac6d8', '/images/cafe/capuchino-canela.jpg', 'drinks', 1200, 1600, 290),
-  ('5f079344-5874-5531-b738-94db83c612ed', '/images/cafe/cafe-brule.jpg', 'drinks', 1200, 1600, 300),
+  ('5f079344-5874-5531-b738-94db83c612ed', '/images/cafe/cafe-brule.jpg', 'drinks', 1200, 928, 300),
   ('dbfbe62f-9c64-5e45-9318-33cce8f1710a', '/images/cafe/cafe-brule-taza.jpg', 'drinks', 1200, 1600, 310),
   ('99842428-4b36-5828-bf17-29aa3cd34163', '/images/cafe/matcha-latte.jpg', 'drinks', 1200, 1600, 320),
   ('36efcc73-4f7f-49b2-8ade-75ea328e3167', '/images/cafe/croissants.jpg', 'breakfast', 1012, 1800, 330),
   ('5072b49b-5740-42b3-99c5-5fb78c2c0054', '/images/cafe/latte-art-limon.jpg', 'breakfast', 1800, 1350, 340),
   ('beb09803-9020-5f93-92ff-beb13416023d', '/images/cafe/croissant-mantequilla.jpg', 'breakfast', 1600, 1385, 350),
-  ('5e761e60-d86f-5bce-8f51-65091282169e', '/images/cafe/tostada-tomate.jpg', 'breakfast', 900, 1600, 360)
+  ('5e761e60-d86f-5bce-8f51-65091282169e', '/images/cafe/tostada-tomate.jpg', 'breakfast', 756, 1072, 360)
 on conflict (id) do update set image_path = excluded.image_path, category = excluded.category, width = excluded.width, height = excluded.height, sort_order = excluded.sort_order;
 
 insert into public.gallery_image_translations (image_id, locale, alt) values

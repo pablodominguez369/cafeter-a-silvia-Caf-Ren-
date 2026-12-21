@@ -15,7 +15,7 @@ export async function getContentOverrides(locale: string): Promise<Record<string
 }
 
 export const SITE_IMAGE_SLOTS = {
-  "home.hero": "/images/cafe/local-salon.jpg",
+  "home.hero": "/images/cafe/interior-salon-hero.jpg",
   "home.intro": "/images/cafe/latte-art-corazon.jpg",
   "home.breakfast": "/images/cafe/croissant-mantequilla.jpg",
   "home.savory": "/images/cafe/tostada-tomate.jpg",
