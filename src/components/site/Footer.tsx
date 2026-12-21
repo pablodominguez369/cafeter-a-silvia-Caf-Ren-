@@ -1,5 +1,4 @@
 import { getTranslations } from "next-intl/server";
-import NextLink from "next/link";
 import { Link } from "@/i18n/navigation";
 import { getBusinessInfo, getOpeningHours } from "@/lib/data/business";
 import { directionsHref, fullAddress, telHref, whatsappHref } from "@/lib/contact";
@@ -126,7 +125,9 @@ export async function Footer() {
               <CookieSettingsButton label={t("Footer.cookieSettings")} className="hover:text-gold-300" />
             </li>
             <li>
-              <NextLink href="/admin" rel="nofollow" prefetch={false} className="hover:text-gold-300">{t("Footer.admin")}</NextLink>
+              {/* Full page load on purpose: /admin is outside the localized app and, in preview mode, redirects to a static demo. */}
+              {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+              <a href="/admin" rel="nofollow" className="hover:text-gold-300">{t("Footer.admin")}</a>
             </li>
           </ul>
         </div>
