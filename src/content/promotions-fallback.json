@@ -1,0 +1,31 @@
+[
+ {
+  "id": "5605edf5-4d3f-5ea0-a7ec-803f63fc8ded",
+  "image_path": "/images/cafe/croissant-mantequilla.jpg",
+  "starts_on": null,
+  "ends_on": null,
+  "is_featured": true,
+  "promotion_translations": [
+   {
+    "locale": "es",
+    "title": "Desayuno completo por 3,20 €",
+    "description": "Café + croissant + zumo de naranja pequeño, o café + tostada con tomate + zumo de naranja pequeño. Y muchas más combinaciones en la barra."
+   },
+   {
+    "locale": "en",
+    "title": "Full breakfast for €3.20",
+    "description": "Coffee + croissant + small orange juice, or coffee + toast with tomato + small orange juice. And many more combinations at the counter."
+   },
+   {
+    "locale": "de",
+    "title": "Komplettes Frühstück für 3,20 €",
+    "description": "Kaffee + Croissant + kleiner Orangensaft oder Kaffee + Toast mit Tomate + kleiner Orangensaft. Und viele weitere Kombinationen an der Theke."
+   },
+   {
+    "locale": "fr",
+    "title": "Petit-déjeuner complet à 3,20 €",
+    "description": "Café + croissant + petit jus d'orange, ou café + tartine à la tomate + petit jus d'orange. Et bien d'autres formules au comptoir."
+   }
+  ]
+ }
+]

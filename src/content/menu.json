@@ -1,0 +1,5775 @@
+{
+ "categories": [
+  {
+   "id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "slug": "cafes",
+   "sort_order": 10,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Cafés",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kaffee",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Cafés",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "slug": "chocolates-bebidas-calientes",
+   "sort_order": 20,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Chocolates y bebidas calientes",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Hot chocolate & hot drinks",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Heiße Schokolade & warme Getränke",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chocolats & boissons chaudes",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "slug": "tes-infusiones",
+   "sort_order": 30,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Tés e infusiones",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Teas & infusions",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tees & Aufgüsse",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Thés & infusions",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "slug": "desayunos-tostadas",
+   "sort_order": 40,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Desayunos y tostadas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Breakfasts & toasts",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Frühstück & Toasts",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petits-déjeuners & tartines",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "slug": "bolleria-croissants",
+   "sort_order": 50,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Bollería y croissants",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pastries & croissants",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gebäck & Croissants",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Viennoiseries & croissants",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "slug": "pasteleria-francesa",
+   "sort_order": 60,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Pastelería francesa",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "French patisserie",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Französische Patisserie",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Pâtisserie française",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "slug": "tartas",
+   "sort_order": 70,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Tartas (por porción)",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Cakes (by the slice)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Torten (pro Stück)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteaux (à la part)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "bab9505f-0f48-50d2-a405-ddb868e56e36",
+   "slug": "pasteleria-italiana",
+   "sort_order": 80,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Pastelería italiana",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Italian pastries",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Italienisches Gebäck",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Pâtisserie italienne",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "slug": "salado",
+   "sort_order": 90,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Pulgas, bocadillos y salado",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Rolls, sandwiches & savoury",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Brötchen, Bocadillos & Herzhaftes",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petits pains, sandwichs & salé",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "slug": "refrescos-zumos",
+   "sort_order": 100,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Refrescos, zumos y agua",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Soft drinks, juices & water",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Erfrischungsgetränke, Säfte & Wasser",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sodas, jus & eau",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "slug": "vinos-vermut",
+   "sort_order": 110,
+   "category_translations": [
+    {
+     "locale": "es",
+     "name": "Vinos y vermut",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Wine & vermouth",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Wein & Wermut",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Vins & vermouth",
+     "description": null
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "9ce40cf7-71d5-5d72-8b37-2f8ac6aa5cdb",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 140,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café solo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Espresso",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Espresso",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café noir",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "84c7adc5-a132-56cf-93d2-56f66d6aa683",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 140,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café cortado",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Cortado (espresso with a dash of milk)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Cortado (Espresso mit etwas Milch)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café noisette",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "73f2ca88-16f2-5759-977e-513a7bb79980",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café con leche",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee with milk",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Milchkaffee",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café au lait",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "c275939e-c03b-5a40-9546-867b08865826",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café con leche en vaso",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee with milk in a glass",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Milchkaffee im Glas",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café au lait en verre",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "7434efc5-d847-52f5-8ab8-5a086b1ba1e1",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café americano",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Americano",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Americano",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café américain",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a70ef8e9-33b8-5d11-9f6f-6f51a3d1e06e",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café grande",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Large coffee",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Großer Kaffee",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Grand café",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "295a42f3-13d2-5344-90d4-d15b7c382483",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café doble carga",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Double-shot coffee",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kaffee mit doppeltem Espresso",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café double",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "9d8bf103-8e6a-50a8-b29a-66b1d647c1b1",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 220,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Capuchino",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Cappuccino",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Cappuccino",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Cappuccino",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "38808d0b-58e9-59ba-913d-0f7239cc777c",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 230,
+   "image_path": "/images/cafe/cafe-brule.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café brulé",
+     "description": "Café con una capa de azúcar caramelizada."
+    },
+    {
+     "locale": "en",
+     "name": "Café brûlé",
+     "description": "Coffee topped with a caramelised sugar crust."
+    },
+    {
+     "locale": "de",
+     "name": "Café brûlé",
+     "description": "Kaffee mit karamellisierter Zuckerkruste."
+    },
+    {
+     "locale": "fr",
+     "name": "Café brûlé",
+     "description": "Café surmonté d'une croûte de sucre caramélisé."
+    }
+   ]
+  },
+  {
+   "id": "592c8446-685f-52f6-8a2e-f881551389af",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café bombón",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Café bombón (espresso with condensed milk)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Café Bombón (Espresso mit Kondensmilch)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café bombón (expresso au lait concentré)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "8124422e-bf35-527a-b9c5-65d130042971",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 110,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café Venecia",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Café Venecia",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Café Venecia",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café Venecia",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4771adff-c699-5ff0-a9c4-0e2730f27bfc",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 150,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 120,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café con hielo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee with ice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kaffee mit Eis",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café avec glaçons",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a32bd15f-0934-5629-abe1-78675d9a5bb1",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 130,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café con gotas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Café con gotas",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Café con gotas",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café con gotas",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "06cb7a53-8712-5c07-86fa-73204e47cd33",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 130,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 140,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Descafeinado solo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Decaf espresso",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Entkoffeinierter Espresso",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Déca",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "56b6f9ca-92c6-5f1e-a81c-1cbab6414e2b",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 130,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 150,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Descafeinado cortado",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Decaf cortado",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Entkoffeinierter Cortado",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Déca noisette",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "3906f2ac-17e3-5f8d-8fb3-b2ec3a6c947e",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 220,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 160,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Carajillo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Carajillo (coffee with liqueur)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Carajillo (Kaffee mit Likör)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Carajillo (café arrosé)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "5d529127-963b-5368-9f27-b7f0c57b4120",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 170,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café Baileys (solo o cortado)",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Baileys coffee (black or cortado)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kaffee mit Baileys (schwarz oder Cortado)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café Baileys (noir ou noisette)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ece03253-3d48-542e-a1ee-2fa0a91386e1",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 180,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café Baileys con hielo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Iced Baileys coffee",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kaffee mit Baileys und Eis",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café Baileys avec glaçons",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4c470f77-b9b2-568b-baa9-270cde17ea95",
+   "category_id": "fdce1867-f983-5156-bc40-56e8655700a7",
+   "price_cents": 280,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 190,
+   "categories": {
+    "slug": "cafes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café con leche, hielo y Baileys",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee with milk, ice and Baileys",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Milchkaffee mit Eis und Baileys",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café au lait, glaçons et Baileys",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "5ab7b8d3-c40b-5bfb-9e86-5282f6f73db9",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 195,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Chocolate clásico",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Classic hot chocolate",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Klassische heiße Schokolade",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chocolat chaud classique",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "29282844-9385-54f1-b6a9-5f0b1781391b",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 215,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Chocolate a la naranja",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Orange hot chocolate",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Heiße Schokolade mit Orange",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chocolat chaud à l'orange",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a07cf4a6-69b7-55df-86f4-a14fb7ed909d",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 225,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Chocolate blanco con nata",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "White hot chocolate with cream",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Weiße heiße Schokolade mit Sahne",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chocolat blanc chaud et chantilly",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "f0a36a42-2b3a-5d16-90cd-11a4e618f17a",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 245,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Chocolate con marshmallows",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Hot chocolate with marshmallows",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Heiße Schokolade mit Marshmallows",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chocolat chaud aux marshmallows",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ff8ec000-4699-52bf-9db7-5f5865f52b7c",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 245,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Chocolate con galleta",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Hot chocolate with biscuit",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Heiße Schokolade mit Keks",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chocolat chaud au biscuit",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "399d7d44-9544-51db-813b-309f6e120858",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 320,
+   "image_path": "/images/cafe/matcha-latte.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Matcha latte",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Matcha latte",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Matcha Latte",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Matcha latte",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "be7db37f-0a30-52f6-a55a-b4d20a73fbfc",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Cola Cao",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Cola Cao (cocoa drink)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Cola Cao (Kakao)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Cola Cao (cacao)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "aa0aa5d5-026f-5394-9401-9af0d30901eb",
+   "category_id": "2d0fb1cc-7c0a-50d3-baf0-bfb7efa348f4",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "chocolates-bebidas-calientes"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vaso de leche",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Glass of milk",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Glas Milch",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Verre de lait",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "1dc3653e-5faf-5fc4-822c-4a0abe6f797f",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Rooibos Relax",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Rooibos Relax",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Rooibos Relax",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Rooibos Relax",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "656ff765-a26f-5f04-b16f-f29da17d5c8b",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Té negro",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Black tea",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Schwarzer Tee",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Thé noir",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "6497a151-1653-5975-a9f5-0deb0613e8b9",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Rooibos frutas del bosque",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Forest fruit rooibos",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Rooibos Waldfrucht",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Rooibos fruits des bois",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "bdf30a08-bd26-57bc-ad55-8c239945b84b",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Té rojo del deseo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Red tea \"del deseo\"",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Roter Tee „del deseo“",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Thé rouge « del deseo »",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "5c8974ea-c415-530c-b8d3-9f533598f2ad",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Té verde jazmín",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Jasmine green tea",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Grüner Jasmintee",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Thé vert au jasmin",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "0112996d-3604-5f92-9cff-df01e8dafc76",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Manzanilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Chamomile",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kamille",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Camomille",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ea8f3c90-37ca-5ea2-9cce-87144f197175",
+   "category_id": "a6dee368-7e7d-5a46-8dc0-323a621b2f3a",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "tes-infusiones"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Poleo menta",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pennyroyal mint",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Polei-Minze",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Menthe pouliot",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b1d59746-f31a-5cdf-8127-f224c4312ef3",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 320,
+   "image_path": "/images/cafe/croissant-mantequilla.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": true,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Desayuno: café, croissant y zumo de naranja pequeño",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Breakfast: coffee, croissant and small orange juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Frühstück: Kaffee, Croissant und kleiner Orangensaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit-déjeuner : café, croissant et petit jus d'orange",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a3a65a18-b55e-5624-af82-aab6b6a3630c",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 320,
+   "image_path": "/images/cafe/tostada-tomate.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": true,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Desayuno: café, tostada con tomate y zumo de naranja pequeño",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Breakfast: coffee, toast with tomato and small orange juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Frühstück: Kaffee, Toast mit Tomate und kleiner Orangensaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit-déjeuner : café, tartine à la tomate et petit jus d'orange",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "5ce5e7b9-4115-5513-ac80-7fcf71d3c864",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 180,
+   "image_path": "/images/cafe/tostada-tomate.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tostada con tomate y aceite",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Toast with tomato and olive oil",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Toast mit Tomate und Olivenöl",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartine tomate et huile d'olive",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "8eedf679-74c6-50e8-8bf1-e463c99acff7",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tostada con mermelada y mantequilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Toast with jam and butter",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Toast mit Marmelade und Butter",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartine confiture et beurre",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "f7761ca7-9270-5a50-bef3-0d54b2a4cc1f",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 260,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tostada de queso y bacon",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Toast with cheese and bacon",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Toast mit Käse und Speck",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartine fromage et bacon",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "66bb989c-db3e-5483-a1d6-32737c2d695a",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 290,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tostada de jamón y tomate",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Toast with ham and tomato",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Toast mit Schinken und Tomate",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartine jambon et tomate",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "7132e9fb-bf81-5973-90f5-c816fa8905e5",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tostada de jamón y aguacate",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Toast with ham and avocado",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Toast mit Schinken und Avocado",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartine jambon et avocat",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "1bb530b3-497b-5dc5-970c-74fd935fc971",
+   "category_id": "87ae3f85-2b5b-5adc-b1e1-0e56c8b7c912",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "desayunos-tostadas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tostada de jamón ibérico",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Toast with Iberian ham",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Toast mit Ibérico-Schinken",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartine au jambon ibérique",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "9e2daed8-f35b-5c3f-8a1d-2af99f44a286",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 210,
+   "image_path": "/images/cafe/croissant-mantequilla.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croissant grande de mantequilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Large butter croissant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Großes Buttercroissant",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Grand croissant au beurre",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "c037a2d6-8d97-578a-853a-1397dc52b30a",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 140,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croissant",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Croissant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Croissant",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Croissant",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "63f2507e-e311-55fc-863d-c822aa7e9175",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croissant a la plancha",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Grilled croissant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gegrilltes Croissant",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Croissant grillé",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "835306d5-25b0-586a-a92c-9286fc835317",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croissant de chocolate",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Chocolate croissant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Schokoladencroissant",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Croissant au chocolat",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "75931f28-6b06-5afe-a889-823068d5d159",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 200,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croissant de jamón y queso",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Ham and cheese croissant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Croissant mit Schinken und Käse",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Croissant jambon-fromage",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "02268234-8d63-5850-b9f8-13a16d0c0da2",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 260,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croissant grande relleno",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Large filled croissant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Großes gefülltes Croissant",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Grand croissant garni",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "2341e93e-0c61-59e3-87b7-848080259791",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Napolitana",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Napolitana (chocolate pastry)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Napolitana (Schokoladengebäck)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Napolitaine (pain au chocolat)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b09ba0c2-51d8-5d66-863a-7d4663d6485a",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Raqueta",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Raqueta (filled pastry)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Raqueta (gefülltes Gebäck)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Raqueta (viennoiserie garnie)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "200801fb-42e2-56ce-9a0a-c017893e2d5b",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Triángulo relleno de manzana",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Apple turnover",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Apfeltasche",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chausson aux pommes",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "e8d21c3d-5704-5a36-ba97-7a9f79e3fa71",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Muffin",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Muffin",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Muffin",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Muffin",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "c2261083-bf31-54d3-8d99-b3d6aaf32a9f",
+   "category_id": "37a18355-4950-5673-89fe-cd92c8263fa1",
+   "price_cents": 160,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 110,
+   "categories": {
+    "slug": "bolleria-croissants"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Berlina rellena",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Filled doughnut",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gefüllter Berliner",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Beignet fourré",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4834d726-063c-5255-b375-39b3247a1b37",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 710,
+   "image_path": "/images/cafe/pastel-mango-eiffel.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": true,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Mango",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mango",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Mango",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Mangue",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ad26177e-dba8-506d-8006-243e5035b138",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 690,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": true,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Mandarina",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mandarin",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Mandarine",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Mandarine",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "e2fa315b-cec3-59a1-995e-f12cb0446fe7",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 710,
+   "image_path": "/images/cafe/pastel-cacahuete.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": true,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Cacahuete",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Peanut",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Erdnuss",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Cacahuète",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "75179df6-7291-58e1-aff4-1f09aff56020",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 710,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": true,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pistacho",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pistachio",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Pistazie",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Pistache",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "d60454e9-8c89-54b1-9383-fc1eed8a7cad",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 690,
+   "image_path": "/images/cafe/pastel-frambuesa.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Frambuesa",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Raspberry",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Himbeere",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Framboise",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "5e3bd9ec-3535-5e8a-94e0-6e4582e69a69",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 700,
+   "image_path": "/images/cafe/pastel-arandano.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Arándano",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Blueberry",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Heidelbeere",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Myrtille",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "054a2a31-9010-5ed1-bb46-6ac3533ddf90",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 700,
+   "image_path": "/images/cafe/pastel-cafe.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Café",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kaffee",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Café",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "f5182af0-e7fa-5dfb-86dc-2f438c33474d",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 550,
+   "image_path": "/images/cafe/pastel-platano.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Plátano",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Banana",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Banane",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Banane",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "820aa07d-f21b-55bc-b78d-0e43a6eb0f8c",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 650,
+   "image_path": "/images/cafe/amour.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Amour",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Amour",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Amour",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Amour",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "6417fb7f-777c-5782-858d-4c73435cfa42",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 650,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Fresa",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Strawberry",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Erdbeere",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Fraise",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "85a0f08d-c0ae-5e0c-a8a0-1676ce2d9c0a",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 700,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 110,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Limón",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Lemon",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Zitrone",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Citron",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "7719faf4-786e-50f1-b46a-78f9863b48e5",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 700,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 120,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Manzana",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Apple",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Apfel",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Pomme",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ca6b465f-0945-5fb3-885b-564ac8b1e460",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 750,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 130,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Fruta de la pasión",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Passion fruit",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Maracuja",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Fruit de la passion",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "f1f92b8e-b5af-5c04-93f1-3c2992b2b9d0",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 750,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 140,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vainilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Vanilla",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Vanille",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Vanille",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "3b0f1b99-2097-583b-baca-88c3616e38c9",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 780,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 150,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vaina de vainilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Vanilla pod",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Vanilleschote",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gousse de vanille",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "9ae16ec8-4bee-5b1c-bf2a-92ace4704c58",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 690,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 160,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Cookie caramel",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Cookie caramel",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Cookie Caramel",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Cookie caramel",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "205a330a-41b1-5d6c-b933-e0362d48f07d",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 720,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 170,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Palomita",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Popcorn",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Popcorn",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Pop-corn",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "222418c3-46f6-5da8-a2c1-c0fd21dd174a",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 490,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 180,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Avellana mini",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mini hazelnut",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Mini-Haselnuss",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Mini noisette",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "73a396af-fc88-5bfb-8985-96a68361b3fb",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 690,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 190,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tartaleta de pistacho",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pistachio tartlet",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Pistazien-Tartelette",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartelette à la pistache",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "bf0a0856-fb2a-5466-a02b-cf16a0a8de0d",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 690,
+   "image_path": "/images/cafe/tartaleta-frambuesa.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 200,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tartaleta de frambuesa",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Raspberry tartlet",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Himbeer-Tartelette",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartelette à la framboise",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "188bb6b6-d3b2-5c4d-be3e-850d38d03430",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 600,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 210,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tartaleta de limón",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Lemon tartlet",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Zitronen-Tartelette",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tartelette au citron",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ddb3f947-ec26-56dc-b265-e9b66a20cc12",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 550,
+   "image_path": "/images/cafe/eclair.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 220,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Éclair de café o chocolate",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coffee or chocolate éclair",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Éclair mit Kaffee oder Schokolade",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Éclair au café ou au chocolat",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b94c12b7-7172-5e4a-9249-d655da5ac624",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 450,
+   "image_path": "/images/cafe/fondant-nutella.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 230,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Fondant de Nutella",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Nutella fondant",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Nutella-Fondant",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Fondant au Nutella",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a1b0aee0-1aca-57ad-8552-70eba99579c4",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 300,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 240,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tigre de pistacho o chocolate",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pistachio or chocolate tigré cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tigré mit Pistazie oder Schokolade",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tigré pistache ou chocolat",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "7e6da9ba-fa0c-5990-b6a9-1cbed6cf4ac2",
+   "category_id": "170f4bc7-9ad9-572e-92fe-6ef3ba5824a9",
+   "price_cents": 70,
+   "image_path": "/images/cafe/profiteroles.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 250,
+   "categories": {
+    "slug": "pasteleria-francesa"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Profiteroles (unidad)",
+     "description": "Rellenos de nata."
+    },
+    {
+     "locale": "en",
+     "name": "Profiteroles (each)",
+     "description": "Filled with whipped cream."
+    },
+    {
+     "locale": "de",
+     "name": "Profiteroles (pro Stück)",
+     "description": "Mit Sahne gefüllt."
+    },
+    {
+     "locale": "fr",
+     "name": "Profiteroles (à l'unité)",
+     "description": "Garnies de crème chantilly."
+    }
+   ]
+  },
+  {
+   "id": "412bed17-69cf-5808-8a23-81b6d2988dcb",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 390,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de tres chocolates",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Three-chocolate cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Drei-Schokoladen-Torte",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau aux trois chocolats",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b750c2e7-e176-5fc6-be75-e36ec9dc5388",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 390,
+   "image_path": "/images/cafe/red-velvet.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Red velvet",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Red velvet",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Red Velvet",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Red velvet",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "d1253664-b3ee-5622-84d4-6a7ac3786a67",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 310,
+   "image_path": "/images/cafe/tarta-pistacho.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de pistacho",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pistachio cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Pistazientorte",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau à la pistache",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4cada296-7e9d-5027-8d6a-ffb306e7752c",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 360,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de zanahoria",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Carrot cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Karottenkuchen",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau aux carottes",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "d034f685-9f26-5b52-bc9e-c2e1c8782221",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta Oreo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Oreo cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Oreo-Torte",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau Oreo",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "aedfee85-e687-5daa-9ad6-b498761fa1e1",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de queso",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Cheesecake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Käsekuchen",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Cheesecake",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a8d91fd1-e15f-500c-b36b-39501dda7ec2",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 290,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de manzana",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Apple tart",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Apfelkuchen",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tarte aux pommes",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "dee5f016-9f2c-5561-9344-6f5781ac89ff",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 290,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de la abuela",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Grandma's cake (biscuit and chocolate)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Omas Kuchen (Keks und Schokolade)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau de grand-mère (biscuits et chocolat)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ad3e6cf8-1d02-5b20-9363-938ba33a242c",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 290,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta brownie con caramelo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Caramel brownie cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Brownie-Torte mit Karamell",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau brownie au caramel",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "e287b537-51a5-5fac-beb4-836951d0e2ca",
+   "category_id": "b6c2c76e-c38c-5592-8059-ad57b6abc6d1",
+   "price_cents": 290,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "tartas"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tarta de galleta",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Biscuit cake",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kekstorte",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Gâteau aux biscuits",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "71126821-8839-5e3e-b9ba-34c25a10e088",
+   "category_id": "bab9505f-0f48-50d2-a405-ddb868e56e36",
+   "price_cents": 150,
+   "image_path": "/images/cafe/pasteles-italianos.jpg",
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "pasteleria-italiana"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pasteles italianos variados (cannoli y trottole)",
+     "description": "1 unidad 1,50 € · 2 unidades 2,80 € · 3 unidades 4,00 €."
+    },
+    {
+     "locale": "en",
+     "name": "Assorted Italian pastries (cannoli and trottole)",
+     "description": "1 piece €1.50 · 2 pieces €2.80 · 3 pieces €4.00."
+    },
+    {
+     "locale": "de",
+     "name": "Gemischtes italienisches Gebäck (Cannoli und Trottole)",
+     "description": "1 Stück 1,50 € · 2 Stück 2,80 € · 3 Stück 4,00 €."
+    },
+    {
+     "locale": "fr",
+     "name": "Pâtisseries italiennes variées (cannoli et trottole)",
+     "description": "1 pièce 1,50 € · 2 pièces 2,80 € · 3 pièces 4,00 €."
+    }
+   ]
+  },
+  {
+   "id": "b119cb37-3838-5a3a-9686-565192d2faec",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Patatas bravas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Patatas bravas (fried potatoes with spicy sauce)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Patatas bravas (Kartoffeln mit scharfer Soße)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Patatas bravas (pommes de terre sauce piquante)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "867cf499-7602-5f41-a25e-e30012e1e1e1",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pincho de tortilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Spanish omelette (tapa)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tortilla-Pincho",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Part de tortilla",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "1f3a8fb9-e894-5f2c-9ae8-f5fd77890588",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 90,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Croqueta",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Croquette",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Krokette",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Croquette",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "35c2a18e-ce2e-59d0-900d-607253fd0f54",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 90,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tequeño",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Tequeño (cheese stick)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tequeño (Käsestange)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tequeño (bâtonnet au fromage)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "2b16667f-962e-5670-b49e-1876fbfb0145",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 130,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Huevo relleno",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Stuffed egg",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gefülltes Ei",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Œuf farci",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "47255449-f714-56f4-a294-65e96fc043e6",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 120,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga de tortilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mini roll with Spanish omelette",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Brötchen mit Tortilla",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain à la tortilla",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "29ccf3f6-ad50-5597-92f3-3db6a82fe6dc",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 120,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga variada",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Assorted mini roll",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gemischtes Brötchen",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain varié",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "9a8bb521-4784-55a3-8790-0827cda425ca",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga de lomo y queso",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mini roll with pork loin and cheese",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Brötchen mit Schweinelende und Käse",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain filet de porc et fromage",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "2f853625-8e40-569c-9202-5b11f2b21d60",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga de pollo y pimiento verde",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mini roll with chicken and green pepper",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Brötchen mit Hähnchen und grüner Paprika",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain poulet et poivron vert",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ddc56f8e-1ef9-5017-a6a3-043044feb700",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga de jamón ibérico",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mini roll with Iberian ham",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Brötchen mit Ibérico-Schinken",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain au jambon ibérique",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "aec0c7a6-6a8b-54e5-9001-627db89ea345",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 110,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga vegetal",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Vegetable mini roll",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gemüsebrötchen",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain végétal",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ddafe5c5-5d07-5d9d-a3f2-c48253220ab6",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 120,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pulga de semillas vegetal",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Seeded vegetable roll",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Körnerbrötchen mit Gemüse",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit pain aux graines, végétal",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "66abced3-75a2-509f-aee0-e16a64a1ddec",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 130,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Sándwich de jamón york y queso",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Ham and cheese sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Sandwich mit Kochschinken und Käse",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Croque jambon-fromage",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ea528dfa-9f2a-5064-8e51-8748e68fb000",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 140,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bocadillo de atún",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Tuna sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bocadillo mit Thunfisch",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sandwich au thon",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "847b0b20-e6a7-5b4e-9c8b-af342e31a05b",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 150,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bocadillo de chorizo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Chorizo sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bocadillo mit Chorizo",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sandwich au chorizo",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "177b4885-68cb-5582-94c8-3ef68688c932",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 160,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bocadillo de tortilla francesa",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "French omelette sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bocadillo mit Omelett",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sandwich à l'omelette",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "31bf982d-1595-578f-ba5b-d318efac60a6",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 170,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bocadillo de tortilla francesa con chorizo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "French omelette and chorizo sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bocadillo mit Omelett und Chorizo",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sandwich omelette et chorizo",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "2f63b783-3800-5961-9af9-6c1fd2c99fa4",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 180,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bocadillo de huevo y bacon",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Egg and bacon sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bocadillo mit Ei und Speck",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sandwich œuf et bacon",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "7b381101-1ffe-5068-bb31-dd431946b80e",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 260,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 190,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vegetal de atún",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Tuna and salad sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Thunfisch-Gemüse-Sandwich",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Sandwich thon-crudités",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "fc579b26-cb40-5d1f-9c1f-42313d87598d",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 350,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 200,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bocata grande vegetal de atún",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Large tuna and salad sandwich",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Großes Thunfisch-Gemüse-Sandwich",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Grand sandwich thon-crudités",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "6e8fccef-417f-5869-b276-ea892250dad0",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 330,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 210,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Pan relleno con huevo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Filled bread with egg",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Gefülltes Brot mit Ei",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Pain garni à l'œuf",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "8ae438c8-8d51-538e-bb63-a2baceb9fa08",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 220,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 220,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tortilla de jamón y chorizo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Omelette with ham and chorizo",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tortilla mit Schinken und Chorizo",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tortilla jambon et chorizo",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "7f3e466a-1cef-5d9a-89ca-955beb3b8974",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 230,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Empanada de atún",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Tuna pie",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Thunfisch-Empanada",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Empanada au thon",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a00ce54c-370e-5145-86cf-b0ad896fead7",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 290,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 240,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Empanadas argentinas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Argentinian empanadas",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Argentinische Empanadas",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Empanadas argentines",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "03a2afe4-9c91-54f2-9cde-c46d8553275d",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 280,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 250,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tex Mex",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Tex Mex",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tex Mex",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tex Mex",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "92090220-4611-5c63-9537-ec8e5c845cb9",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 260,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Mini pizza",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Mini pizza",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Mini-Pizza",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Mini pizza",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ca7efb90-9753-5930-8a1e-5b0d5f919767",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 100,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 270,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Capataces",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Capataces",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Capataces",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Capataces",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "2b24ceb0-cf54-581a-af97-6d81bdab3190",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 150,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 280,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Capataces de anchoas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Capataces with anchovies",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Capataces mit Sardellen",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Capataces aux anchois",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "e0c30289-373e-5a39-ab0e-1622c22a45ab",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 150,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 290,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Chorizo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Chorizo",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Chorizo",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Chorizo",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "acefacfc-0e94-5408-9c8d-2ed098ede7cf",
+   "category_id": "d3094d24-35f0-5b3d-bc45-91e174b2b82d",
+   "price_cents": 150,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 300,
+   "categories": {
+    "slug": "salado"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Morcilla",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Morcilla (black pudding)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Morcilla (Blutwurst)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Morcilla (boudin noir)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "a9cbd928-f130-5c1d-9882-7774667a3b1d",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 200,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Zumo de naranja natural",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Fresh orange juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Frischer Orangensaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Jus d'orange pressé",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "908f1381-50a2-5c4a-a05d-51a53c982707",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Zumo de naranja natural pequeño",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Small fresh orange juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kleiner frischer Orangensaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit jus d'orange pressé",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4ed5dcc3-77a3-57fb-99c5-070dcd038fa6",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 200,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Zumo de melocotón",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Peach juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Pfirsichsaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Jus de pêche",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "07424b3c-848e-5c21-9794-eecf8bdfd677",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 200,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Zumo de piña",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Pineapple juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Ananassaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Jus d'ananas",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b185e982-2eca-5903-8444-532862452d0b",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 200,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bifrutas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Bifrutas",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bifrutas",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Bifrutas",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "5d10b581-b86f-556b-a4e1-44e69c01782d",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 100,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Mosto pequeño",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Small grape juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kleiner Traubensaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit jus de raisin",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "691086ea-852a-54d8-a0ef-10079a8e5641",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Mosto grande",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Large grape juice",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Großer Traubensaft",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Grand jus de raisin",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "04cbe5c8-b2cd-5e2e-a474-fc1c449a9506",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Coca-Cola",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coca-Cola",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Coca-Cola",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Coca-Cola",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4c8b570d-d578-5319-9b08-f6a2fba927d1",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Coca-Cola Zero",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coca-Cola Zero",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Coca-Cola Zero",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Coca-Cola Zero",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "57ed178f-33df-5345-abf0-71ee371dec29",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Kas naranja",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Kas orange",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kas Orange",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Kas orange",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "665eb661-83e4-51f3-a84f-319db75962b7",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 110,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Kas limón",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Kas lemon",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kas Zitrone",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Kas citron",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "28d72f5e-a8be-5756-a2bc-3fb3d69a8275",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 120,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Bitter Kas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Bitter Kas",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Bitter Kas",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Bitter Kas",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "02339e18-421f-5175-aa5f-d1b743f4a8a4",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 130,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Aquarius limón o naranja",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Aquarius lemon or orange",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Aquarius Zitrone oder Orange",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Aquarius citron ou orange",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "1d88ea95-37e7-5a04-a8b8-adfd6bfa7f6e",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 140,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Nestea",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Nestea",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Nestea",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Nestea",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "4cdd96d8-ab2d-55c0-8757-9bdafa63911e",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 150,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Tónica",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Tonic water",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Tonic Water",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Tonic",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "c62cba99-cda6-5bfd-823d-32b44f1ff221",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 160,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Red Bull",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Red Bull",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Red Bull",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Red Bull",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "f47e1762-faa2-5fbd-8584-693bf54ec0a3",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 120,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 170,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Agua",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Water",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Wasser",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Eau",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "8b597b90-bb3e-5f91-aaef-f91de61bfa47",
+   "category_id": "13bb89d9-80f6-5b04-9e57-c15634cd2f6e",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 180,
+   "categories": {
+    "slug": "refrescos-zumos"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Agua con gas",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Sparkling water",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Mineralwasser mit Kohlensäure",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Eau gazeuse",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "6b8abca1-64ae-5c2b-872b-bcbc28d95025",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 210,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 10,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Beronia",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Beronia",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Beronia",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Beronia",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "beb44cf6-98d6-5390-ab23-469115cf75d8",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 20,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Coto de Rioja",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Coto de Rioja",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Coto de Rioja",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Coto de Rioja",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "b6ff8a17-1ab7-5007-bd65-7aeb14070d6e",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 30,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Aldea Nueva",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Aldea Nueva",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Aldea Nueva",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Aldea Nueva",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "1a1ce8f1-922d-5a38-b300-060affd359f0",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 40,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Ribera tinto",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Ribera red",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Ribera Rotwein",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Ribera rouge",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "0f19a1e0-c449-5e9b-974d-9868e214b9d8",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 190,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 50,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Ribera rosado",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Ribera rosé",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Ribera Rosé",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Ribera rosé",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "0741adf7-1ee5-5f5f-8513-f7507cc6b673",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 230,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 60,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vino crianza",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Crianza red wine",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Crianza-Rotwein",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Vin crianza",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "6493732e-9331-55d7-8baa-4991cce3594d",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 70,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Verdejo",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Verdejo",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Verdejo",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Verdejo",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "9a4c679a-deda-5767-a331-81982d74b3fa",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 90,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 80,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Cosechero",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Young red wine",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Junger Rotwein",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Vin jeune",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "8abf82df-f3fa-5536-8d62-e71775b50ff0",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 100,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 90,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Manchado",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Manchado",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Manchado",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Manchado",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "85b5ecde-d4fb-5d68-b7c9-22e4748382d3",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 110,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 100,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Moscatel",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Moscatel",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Moscatel",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Muscat",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "3e7bc6d4-99b2-5865-9187-5da3fcdff59a",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 150,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 110,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Málaga Virgen",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Málaga Virgen (sweet wine)",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Málaga Virgen (Süßwein)",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Málaga Virgen (vin doux)",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "dd669ad7-0496-5ad6-97e1-21fd74892499",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 250,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 120,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vermut Izaguirre",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Izaguirre vermouth",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Wermut Izaguirre",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Vermouth Izaguirre",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "bea0f02b-34a3-53a5-973b-bdca40c6c7a2",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 180,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 130,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Marianito Izaguirre",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Small Izaguirre vermouth",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kleiner Wermut Izaguirre",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit vermouth Izaguirre",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "ab1fb5d4-23d6-5d97-b7a9-0f0b4fca637a",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 240,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 140,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Vermut Martini",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Martini vermouth",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Wermut Martini",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Vermouth Martini",
+     "description": null
+    }
+   ]
+  },
+  {
+   "id": "33eb4014-a977-59ee-81c9-89607af2ce3d",
+   "category_id": "6b44611f-fbc0-55fc-8b01-8fb5e608d5da",
+   "price_cents": 170,
+   "image_path": null,
+   "allergens": [],
+   "is_available": true,
+   "is_featured": false,
+   "is_demo": false,
+   "sort_order": 150,
+   "categories": {
+    "slug": "vinos-vermut"
+   },
+   "product_translations": [
+    {
+     "locale": "es",
+     "name": "Marianito Martini",
+     "description": null
+    },
+    {
+     "locale": "en",
+     "name": "Small Martini vermouth",
+     "description": null
+    },
+    {
+     "locale": "de",
+     "name": "Kleiner Wermut Martini",
+     "description": null
+    },
+    {
+     "locale": "fr",
+     "name": "Petit vermouth Martini",
+     "description": null
+    }
+   ]
+  }
+ ]
+}

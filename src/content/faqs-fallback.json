@@ -1,0 +1,218 @@
+[
+ {
+  "id": "e24a5cb2-3348-5304-93a7-26efe7bc2b5e",
+  "topic": "reservations",
+  "sort_order": 10,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Cómo puedo reservar mesa?",
+    "answer": "Desde la página de Reservas: elige fecha, hora y número de personas, completa tus datos y envía la solicitud. También puedes llamarnos o escribirnos por WhatsApp al 649 58 20 77."
+   },
+   {
+    "locale": "en",
+    "question": "How can I book a table?",
+    "answer": "On the Reservations page: choose a date, time and number of guests, fill in your details and send the request. You can also call us or send a WhatsApp message to +34 649 58 20 77."
+   },
+   {
+    "locale": "de",
+    "question": "Wie kann ich einen Tisch reservieren?",
+    "answer": "Auf der Seite „Reservierung“: Wählen Sie Datum, Uhrzeit und Personenzahl, geben Sie Ihre Daten ein und senden Sie die Anfrage. Sie können uns auch anrufen oder per WhatsApp schreiben: +34 649 58 20 77."
+   },
+   {
+    "locale": "fr",
+    "question": "Comment réserver une table ?",
+    "answer": "Depuis la page Réservation : choisissez la date, l'heure et le nombre de personnes, indiquez vos coordonnées et envoyez la demande. Vous pouvez aussi nous appeler ou nous écrire sur WhatsApp au +34 649 58 20 77."
+   }
+  ]
+ },
+ {
+  "id": "5b90bbc7-f039-59c3-b2af-6a7023d51cae",
+  "topic": "reservations",
+  "sort_order": 20,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Mi reserva queda confirmada al enviarla?",
+    "answer": "Revisamos personalmente cada solicitud. Al enviarla verás el estado «Pendiente» y te avisaremos en cuanto la confirmemos."
+   },
+   {
+    "locale": "en",
+    "question": "Is my booking confirmed as soon as I send it?",
+    "answer": "We review every request personally. After sending it you will see the status \"Pending\" and we will let you know as soon as it is confirmed."
+   },
+   {
+    "locale": "de",
+    "question": "Ist meine Reservierung sofort bestätigt?",
+    "answer": "Wir prüfen jede Anfrage persönlich. Nach dem Absenden sehen Sie den Status „Ausstehend“, und wir melden uns, sobald sie bestätigt ist."
+   },
+   {
+    "locale": "fr",
+    "question": "Ma réservation est-elle confirmée dès l'envoi ?",
+    "answer": "Nous vérifions chaque demande personnellement. Après l'envoi, elle apparaît « En attente » et nous vous prévenons dès qu'elle est confirmée."
+   }
+  ]
+ },
+ {
+  "id": "9f7f0908-9f02-5501-8384-1e787ba7a933",
+  "topic": "reservations",
+  "sort_order": 30,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Puedo modificar o cancelar mi reserva?",
+    "answer": "Sí, hasta 2 horas antes de la hora reservada, desde el enlace personal de tu reserva o llamándonos. Si se te hace tarde, avísanos."
+   },
+   {
+    "locale": "en",
+    "question": "Can I change or cancel my booking?",
+    "answer": "Yes, up to 2 hours before your booking time, using the personal link for your booking or by calling us. If you are running late, please let us know."
+   },
+   {
+    "locale": "de",
+    "question": "Kann ich meine Reservierung ändern oder stornieren?",
+    "answer": "Ja, bis 2 Stunden vor der reservierten Uhrzeit über den persönlichen Link Ihrer Reservierung oder telefonisch. Wenn Sie sich verspäten, sagen Sie uns bitte Bescheid."
+   },
+   {
+    "locale": "fr",
+    "question": "Puis-je modifier ou annuler ma réservation ?",
+    "answer": "Oui, jusqu'à 2 heures avant l'heure réservée, via le lien personnel de votre réservation ou par téléphone. Si vous avez du retard, prévenez-nous."
+   }
+  ]
+ },
+ {
+  "id": "98bdd9b3-7867-5c80-9c90-dd6aa34ca9c8",
+  "topic": "general",
+  "sort_order": 40,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Puedo celebrar un cumpleaños, un evento o una reunión?",
+    "answer": "Sí. En Café René se celebran cumpleaños, eventos, reuniones y encuentros. Llámanos o escríbenos por WhatsApp y lo organizamos contigo."
+   },
+   {
+    "locale": "en",
+    "question": "Can I hold a birthday, an event or a meeting?",
+    "answer": "Yes. Café René hosts birthdays, events, meetings and get-togethers. Call us or send us a WhatsApp message and we will organise it with you."
+   },
+   {
+    "locale": "de",
+    "question": "Kann ich einen Geburtstag, ein Event oder ein Treffen feiern?",
+    "answer": "Ja. Im Café René finden Geburtstage, Events, Besprechungen und Treffen statt. Rufen Sie uns an oder schreiben Sie uns per WhatsApp, wir planen es gemeinsam."
+   },
+   {
+    "locale": "fr",
+    "question": "Puis-je organiser un anniversaire, un événement ou une réunion ?",
+    "answer": "Oui. Le Café René accueille anniversaires, événements, réunions et rencontres. Appelez-nous ou écrivez-nous sur WhatsApp et nous l'organiserons avec vous."
+   }
+  ]
+ },
+ {
+  "id": "ae71b39f-3b42-504b-94cd-0fb60c7413d3",
+  "topic": "location",
+  "sort_order": 50,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Tenéis terraza?",
+    "answer": "De momento no. Tendremos terraza a partir del verano."
+   },
+   {
+    "locale": "en",
+    "question": "Do you have a terrace?",
+    "answer": "Not yet. We will have a terrace from the summer."
+   },
+   {
+    "locale": "de",
+    "question": "Haben Sie eine Terrasse?",
+    "answer": "Im Moment nicht. Ab dem Sommer haben wir eine Terrasse."
+   },
+   {
+    "locale": "fr",
+    "question": "Avez-vous une terrasse ?",
+    "answer": "Pas pour le moment. Nous aurons une terrasse à partir de l'été."
+   }
+  ]
+ },
+ {
+  "id": "373d2046-d32e-58f7-ad90-f845faf13b1b",
+  "topic": "location",
+  "sort_order": 60,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿El local es accesible?",
+    "answer": "Sí, el local es accesible para personas en silla de ruedas."
+   },
+   {
+    "locale": "en",
+    "question": "Is the café accessible?",
+    "answer": "Yes, the café is wheelchair accessible."
+   },
+   {
+    "locale": "de",
+    "question": "Ist das Café barrierefrei?",
+    "answer": "Ja, das Café ist für Rollstuhlfahrer zugänglich."
+   },
+   {
+    "locale": "fr",
+    "question": "Le café est-il accessible ?",
+    "answer": "Oui, le café est accessible aux personnes en fauteuil roulant."
+   }
+  ]
+ },
+ {
+  "id": "f6ab37b8-4bb5-5521-af7c-ec22dd06eb36",
+  "topic": "location",
+  "sort_order": 70,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Dónde puedo aparcar?",
+    "answer": "Hay aparcamiento gratuito en los supermercados Aldi y Lupa, a unos 20–30 metros del local."
+   },
+   {
+    "locale": "en",
+    "question": "Where can I park?",
+    "answer": "There is free parking at the Aldi and Lupa supermarkets, about 20–30 metres from the café."
+   },
+   {
+    "locale": "de",
+    "question": "Wo kann ich parken?",
+    "answer": "Kostenlose Parkplätze gibt es bei den Supermärkten Aldi und Lupa, etwa 20–30 Meter vom Café entfernt."
+   },
+   {
+    "locale": "fr",
+    "question": "Où puis-je me garer ?",
+    "answer": "Un parking gratuit est disponible aux supermarchés Aldi et Lupa, à environ 20–30 mètres du café."
+   }
+  ]
+ },
+ {
+  "id": "4c2b6328-28f9-5f1e-b814-0da6de5915a1",
+  "topic": "menu",
+  "sort_order": 80,
+  "faq_translations": [
+   {
+    "locale": "es",
+    "question": "¿Tenéis información sobre alérgenos?",
+    "answer": "Sí. Conforme al Reglamento (UE) 1169/2011, tenemos a tu disposición la información sobre alérgenos de nuestros productos. Pregunta a nuestro personal antes de pedir."
+   },
+   {
+    "locale": "en",
+    "question": "Do you have allergen information?",
+    "answer": "Yes. In accordance with Regulation (EU) 1169/2011, allergen information for our products is available. Please ask our staff before ordering."
+   },
+   {
+    "locale": "de",
+    "question": "Haben Sie Informationen zu Allergenen?",
+    "answer": "Ja. Gemäß Verordnung (EU) 1169/2011 stellen wir Informationen zu den Allergenen unserer Produkte bereit. Fragen Sie bitte vor der Bestellung unser Personal."
+   },
+   {
+    "locale": "fr",
+    "question": "Avez-vous des informations sur les allergènes ?",
+    "answer": "Oui. Conformément au règlement (UE) 1169/2011, les informations sur les allergènes de nos produits sont disponibles. Demandez à notre personnel avant de commander."
+   }
+  ]
+ }
+]

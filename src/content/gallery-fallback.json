@@ -1,0 +1,902 @@
+[
+  {
+    "id": "7a9dae65-8568-42d2-8b92-6f2fc100c87c",
+    "image_path": "/images/cafe/interior-salon.jpg",
+    "category": "interior",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Salón de Café René con el logotipo en la pared"
+      },
+      {
+        "locale": "en",
+        "alt": "Café René dining room with the logo on the wall"
+      },
+      {
+        "locale": "de",
+        "alt": "Gastraum des Café René mit dem Logo an der Wand"
+      },
+      {
+        "locale": "fr",
+        "alt": "Salle du Café René avec le logo au mur"
+      }
+    ]
+  },
+  {
+    "id": "3110cabf-0d8e-4ae0-b7a9-5eec60010c00",
+    "image_path": "/images/cafe/interior-barra.jpg",
+    "category": "interior",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Barra y mesas de Café René"
+      },
+      {
+        "locale": "en",
+        "alt": "Café René counter and tables"
+      },
+      {
+        "locale": "de",
+        "alt": "Theke und Tische im Café René"
+      },
+      {
+        "locale": "fr",
+        "alt": "Comptoir et tables du Café René"
+      }
+    ]
+  },
+  {
+    "id": "9835f148-7937-5e00-97ef-40ad4b54979e",
+    "image_path": "/images/cafe/local-salon-logo.jpg",
+    "category": "interior",
+    "width": 899,
+    "height": 1599,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Salón de Café René con el logotipo iluminado"
+      },
+      {
+        "locale": "en",
+        "alt": "Café René dining room with the illuminated logo"
+      },
+      {
+        "locale": "de",
+        "alt": "Gastraum des Café René mit beleuchtetem Logo"
+      },
+      {
+        "locale": "fr",
+        "alt": "Salle du Café René avec le logo lumineux"
+      }
+    ]
+  },
+  {
+    "id": "d8a0fa1a-406a-57e7-8587-2e27d7a46c03",
+    "image_path": "/images/cafe/local-sofas.jpg",
+    "category": "interior",
+    "width": 1599,
+    "height": 899,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Zona de sofás junto al ventanal"
+      },
+      {
+        "locale": "en",
+        "alt": "Sofa area by the window"
+      },
+      {
+        "locale": "de",
+        "alt": "Sofaecke am Fenster"
+      },
+      {
+        "locale": "fr",
+        "alt": "Coin canapés près de la baie vitrée"
+      }
+    ]
+  },
+  {
+    "id": "da53e420-a907-5e33-99a1-9894ae296641",
+    "image_path": "/images/cafe/local-salon.jpg",
+    "category": "interior",
+    "width": 899,
+    "height": 1599,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Mesas y bancos tapizados del salón"
+      },
+      {
+        "locale": "en",
+        "alt": "Tables and upholstered benches in the dining room"
+      },
+      {
+        "locale": "de",
+        "alt": "Tische und gepolsterte Bänke im Gastraum"
+      },
+      {
+        "locale": "fr",
+        "alt": "Tables et banquettes de la salle"
+      }
+    ]
+  },
+  {
+    "id": "58200038-802b-53b0-a235-a920b7f8e2d1",
+    "image_path": "/images/cafe/local-ventanal.jpg",
+    "category": "interior",
+    "width": 899,
+    "height": 1599,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Ventanal con el logotipo de Café René"
+      },
+      {
+        "locale": "en",
+        "alt": "Window with the Café René logo"
+      },
+      {
+        "locale": "de",
+        "alt": "Fenster mit dem Logo des Café René"
+      },
+      {
+        "locale": "fr",
+        "alt": "Baie vitrée avec le logo du Café René"
+      }
+    ]
+  },
+  {
+    "id": "4a750e9d-f2bf-5f7e-a9ee-35524bbd5aa3",
+    "image_path": "/images/cafe/local-entrada.jpg",
+    "category": "interior",
+    "width": 899,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Vista del salón desde la entrada"
+      },
+      {
+        "locale": "en",
+        "alt": "View of the dining room from the entrance"
+      },
+      {
+        "locale": "de",
+        "alt": "Blick vom Eingang in den Gastraum"
+      },
+      {
+        "locale": "fr",
+        "alt": "Vue de la salle depuis l'entrée"
+      }
+    ]
+  },
+  {
+    "id": "d0634eca-f55f-47ef-bb64-b28972f4694a",
+    "image_path": "/images/cafe/pastel-mango.jpg",
+    "category": "products",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel con forma de mango junto a una torre Eiffel decorativa"
+      },
+      {
+        "locale": "en",
+        "alt": "Mango-shaped pastry next to a decorative Eiffel Tower"
+      },
+      {
+        "locale": "de",
+        "alt": "Mangoförmiges Törtchen neben einem dekorativen Eiffelturm"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie en forme de mangue à côté d'une tour Eiffel décorative"
+      }
+    ]
+  },
+  {
+    "id": "cead5592-a893-43aa-9bdb-fc355eccbc87",
+    "image_path": "/images/cafe/pasteles-surtidos.jpg",
+    "category": "products",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Surtido de pasteles"
+      },
+      {
+        "locale": "en",
+        "alt": "Assorted pastries"
+      },
+      {
+        "locale": "de",
+        "alt": "Gebäckauswahl"
+      },
+      {
+        "locale": "fr",
+        "alt": "Assortiment de pâtisseries"
+      }
+    ]
+  },
+  {
+    "id": "02170931-43e4-4b6a-aadd-4d9feac06999",
+    "image_path": "/images/cafe/tarta-chocolate.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Tarta de chocolate"
+      },
+      {
+        "locale": "en",
+        "alt": "Chocolate cake"
+      },
+      {
+        "locale": "de",
+        "alt": "Schokoladentorte"
+      },
+      {
+        "locale": "fr",
+        "alt": "Gâteau au chocolat"
+      }
+    ]
+  },
+  {
+    "id": "95066a19-9685-43c2-89f7-965acac9c447",
+    "image_path": "/images/cafe/postre-manzana.jpg",
+    "category": "products",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Postre con forma de manzana"
+      },
+      {
+        "locale": "en",
+        "alt": "Apple-shaped dessert"
+      },
+      {
+        "locale": "de",
+        "alt": "Dessert in Apfelform"
+      },
+      {
+        "locale": "fr",
+        "alt": "Dessert en forme de pomme"
+      }
+    ]
+  },
+  {
+    "id": "c743170c-d2c5-4486-bf9f-0c17497ba6cd",
+    "image_path": "/images/cafe/vitrina-postres.jpg",
+    "category": "products",
+    "width": 1012,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Vitrina de postres"
+      },
+      {
+        "locale": "en",
+        "alt": "Dessert display"
+      },
+      {
+        "locale": "de",
+        "alt": "Dessertvitrine"
+      },
+      {
+        "locale": "fr",
+        "alt": "Vitrine de desserts"
+      }
+    ]
+  },
+  {
+    "id": "86c645f3-05e9-5aab-945a-b750e215e8ad",
+    "image_path": "/images/cafe/pastel-mango-eiffel.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel francés de mango junto a la torre Eiffel decorativa"
+      },
+      {
+        "locale": "en",
+        "alt": "Mango French pastry by the decorative Eiffel Tower"
+      },
+      {
+        "locale": "de",
+        "alt": "Französisches Mango-Törtchen am dekorativen Eiffelturm"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie à la mangue près de la tour Eiffel décorative"
+      }
+    ]
+  },
+  {
+    "id": "3a203f5b-058f-551d-9684-8a6527aa5195",
+    "image_path": "/images/cafe/pasteles-franceses-trio.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pasteles franceses de plátano, café y cacahuete"
+      },
+      {
+        "locale": "en",
+        "alt": "Banana, coffee and peanut French pastries"
+      },
+      {
+        "locale": "de",
+        "alt": "Französische Törtchen mit Banane, Kaffee und Erdnuss"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisseries banane, café et cacahuète"
+      }
+    ]
+  },
+  {
+    "id": "2b396dcf-ce52-5c58-a73e-e482b69fb03f",
+    "image_path": "/images/cafe/pastel-frambuesa.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel francés de frambuesa"
+      },
+      {
+        "locale": "en",
+        "alt": "Raspberry French pastry"
+      },
+      {
+        "locale": "de",
+        "alt": "Französisches Himbeertörtchen"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie à la framboise"
+      }
+    ]
+  },
+  {
+    "id": "286db3b7-3cb8-5f6f-af8a-eeaafad4b661",
+    "image_path": "/images/cafe/amour.jpg",
+    "category": "products",
+    "width": 1600,
+    "height": 1200,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel Amour en forma de corazón"
+      },
+      {
+        "locale": "en",
+        "alt": "Heart-shaped Amour pastry"
+      },
+      {
+        "locale": "de",
+        "alt": "Herzförmiges Törtchen Amour"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie Amour en forme de cœur"
+      }
+    ]
+  },
+  {
+    "id": "8c4d6697-3fb7-527a-8e0b-337156005e25",
+    "image_path": "/images/cafe/eclair.jpg",
+    "category": "products",
+    "width": 900,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Éclairs de café y chocolate"
+      },
+      {
+        "locale": "en",
+        "alt": "Coffee and chocolate éclairs"
+      },
+      {
+        "locale": "de",
+        "alt": "Éclairs mit Kaffee und Schokolade"
+      },
+      {
+        "locale": "fr",
+        "alt": "Éclairs au café et au chocolat"
+      }
+    ]
+  },
+  {
+    "id": "c0efec24-f151-5c34-b261-7d8f0b8e3949",
+    "image_path": "/images/cafe/fondant-nutella.jpg",
+    "category": "products",
+    "width": 1600,
+    "height": 1200,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Fondant de Nutella"
+      },
+      {
+        "locale": "en",
+        "alt": "Nutella fondant"
+      },
+      {
+        "locale": "de",
+        "alt": "Nutella-Fondant"
+      },
+      {
+        "locale": "fr",
+        "alt": "Fondant au Nutella"
+      }
+    ]
+  },
+  {
+    "id": "b322e358-8c59-5ab6-a181-7129c401948b",
+    "image_path": "/images/cafe/profiteroles.jpg",
+    "category": "products",
+    "width": 900,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Bandeja de profiteroles"
+      },
+      {
+        "locale": "en",
+        "alt": "Tray of profiteroles"
+      },
+      {
+        "locale": "de",
+        "alt": "Platte mit Profiteroles"
+      },
+      {
+        "locale": "fr",
+        "alt": "Plateau de profiteroles"
+      }
+    ]
+  },
+  {
+    "id": "342abc62-5225-5f12-8d92-0fb8ed02fc78",
+    "image_path": "/images/cafe/red-velvet.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Porción de tarta red velvet"
+      },
+      {
+        "locale": "en",
+        "alt": "Slice of red velvet cake"
+      },
+      {
+        "locale": "de",
+        "alt": "Stück Red-Velvet-Torte"
+      },
+      {
+        "locale": "fr",
+        "alt": "Part de gâteau red velvet"
+      }
+    ]
+  },
+  {
+    "id": "29cde625-2346-5a39-b358-b6ef4acc671d",
+    "image_path": "/images/cafe/tarta-pistacho.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Tarta de pistacho"
+      },
+      {
+        "locale": "en",
+        "alt": "Pistachio cake"
+      },
+      {
+        "locale": "de",
+        "alt": "Pistazientorte"
+      },
+      {
+        "locale": "fr",
+        "alt": "Gâteau à la pistache"
+      }
+    ]
+  },
+  {
+    "id": "d6be87bc-037f-5ca5-a100-250ec5ba7069",
+    "image_path": "/images/cafe/tartaleta-frambuesa.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Tartaleta de frambuesa"
+      },
+      {
+        "locale": "en",
+        "alt": "Raspberry tartlet"
+      },
+      {
+        "locale": "de",
+        "alt": "Himbeer-Tartelette"
+      },
+      {
+        "locale": "fr",
+        "alt": "Tartelette à la framboise"
+      }
+    ]
+  },
+  {
+    "id": "ba1e9b25-d8b8-58ba-ac9f-40088045138f",
+    "image_path": "/images/cafe/pastel-frances-rojo.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel francés glaseado"
+      },
+      {
+        "locale": "en",
+        "alt": "Glazed French pastry"
+      },
+      {
+        "locale": "de",
+        "alt": "Glasiertes französisches Törtchen"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie glacée"
+      }
+    ]
+  },
+  {
+    "id": "4498819c-d380-5061-84a3-d7157ab6596c",
+    "image_path": "/images/cafe/pastel-frances-verde.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel francés con forma de fruta"
+      },
+      {
+        "locale": "en",
+        "alt": "Fruit-shaped French pastry"
+      },
+      {
+        "locale": "de",
+        "alt": "Französisches Törtchen in Fruchtform"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie en forme de fruit"
+      }
+    ]
+  },
+  {
+    "id": "51425ccd-a663-4ff6-aea7-a191ca68ac7a",
+    "image_path": "/images/cafe/latte-art-corazon.jpg",
+    "category": "drinks",
+    "width": 1800,
+    "height": 1320,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Café con leche con latte art en forma de corazón"
+      },
+      {
+        "locale": "en",
+        "alt": "Latte with heart latte art"
+      },
+      {
+        "locale": "de",
+        "alt": "Milchkaffee mit Latte Art in Herzform"
+      },
+      {
+        "locale": "fr",
+        "alt": "Café au lait avec latte art en forme de cœur"
+      }
+    ]
+  },
+  {
+    "id": "96235c14-3aff-4d7c-993f-d1e487f10e3f",
+    "image_path": "/images/cafe/cafe-en-barra.jpg",
+    "category": "drinks",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Café en vaso sobre la barra"
+      },
+      {
+        "locale": "en",
+        "alt": "Layered coffee on the counter"
+      },
+      {
+        "locale": "de",
+        "alt": "Kaffee im Glas auf der Theke"
+      },
+      {
+        "locale": "fr",
+        "alt": "Café en verre sur le comptoir"
+      }
+    ]
+  },
+  {
+    "id": "a46b716e-0dd1-4cc5-aad9-685022685b54",
+    "image_path": "/images/cafe/matcha-frutos-rojos.jpg",
+    "category": "drinks",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Bebida fría de matcha con frutos rojos"
+      },
+      {
+        "locale": "en",
+        "alt": "Iced matcha drink with red berries"
+      },
+      {
+        "locale": "de",
+        "alt": "Eiskalter Matcha mit roten Beeren"
+      },
+      {
+        "locale": "fr",
+        "alt": "Boisson glacée au matcha et fruits rouges"
+      }
+    ]
+  },
+  {
+    "id": "34d71c5a-0997-47bc-a6d6-3ad1e173f2e6",
+    "image_path": "/images/cafe/latte-art-vitrina.jpg",
+    "category": "drinks",
+    "width": 1350,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Capuchino con latte art junto a la vitrina"
+      },
+      {
+        "locale": "en",
+        "alt": "Cappuccino with latte art by the display counter"
+      },
+      {
+        "locale": "de",
+        "alt": "Cappuccino mit Latte Art an der Vitrine"
+      },
+      {
+        "locale": "fr",
+        "alt": "Cappuccino avec latte art près de la vitrine"
+      }
+    ]
+  },
+  {
+    "id": "57d936a1-3a9b-4f2d-bb2d-e58e8a5ac6d8",
+    "image_path": "/images/cafe/capuchino-canela.jpg",
+    "category": "drinks",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Capuchino con canela"
+      },
+      {
+        "locale": "en",
+        "alt": "Cappuccino with cinnamon"
+      },
+      {
+        "locale": "de",
+        "alt": "Cappuccino mit Zimt"
+      },
+      {
+        "locale": "fr",
+        "alt": "Cappuccino à la cannelle"
+      }
+    ]
+  },
+  {
+    "id": "5f079344-5874-5531-b738-94db83c612ed",
+    "image_path": "/images/cafe/cafe-brule.jpg",
+    "category": "drinks",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Café brulé"
+      },
+      {
+        "locale": "en",
+        "alt": "Café brûlé"
+      },
+      {
+        "locale": "de",
+        "alt": "Café brûlé"
+      },
+      {
+        "locale": "fr",
+        "alt": "Café brûlé"
+      }
+    ]
+  },
+  {
+    "id": "dbfbe62f-9c64-5e45-9318-33cce8f1710a",
+    "image_path": "/images/cafe/cafe-brule-taza.jpg",
+    "category": "drinks",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Café brulé en taza"
+      },
+      {
+        "locale": "en",
+        "alt": "Café brûlé in a cup"
+      },
+      {
+        "locale": "de",
+        "alt": "Café brûlé in der Tasse"
+      },
+      {
+        "locale": "fr",
+        "alt": "Café brûlé en tasse"
+      }
+    ]
+  },
+  {
+    "id": "99842428-4b36-5828-bf17-29aa3cd34163",
+    "image_path": "/images/cafe/matcha-latte.jpg",
+    "category": "drinks",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Matcha latte"
+      },
+      {
+        "locale": "en",
+        "alt": "Matcha latte"
+      },
+      {
+        "locale": "de",
+        "alt": "Matcha Latte"
+      },
+      {
+        "locale": "fr",
+        "alt": "Matcha latte"
+      }
+    ]
+  },
+  {
+    "id": "36efcc73-4f7f-49b2-8ade-75ea328e3167",
+    "image_path": "/images/cafe/croissants.jpg",
+    "category": "breakfast",
+    "width": 1012,
+    "height": 1800,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Croissants recién horneados"
+      },
+      {
+        "locale": "en",
+        "alt": "Freshly baked croissants"
+      },
+      {
+        "locale": "de",
+        "alt": "Frisch gebackene Croissants"
+      },
+      {
+        "locale": "fr",
+        "alt": "Croissants tout juste sortis du four"
+      }
+    ]
+  },
+  {
+    "id": "5072b49b-5740-42b3-99c5-5fb78c2c0054",
+    "image_path": "/images/cafe/latte-art-limon.jpg",
+    "category": "breakfast",
+    "width": 1800,
+    "height": 1350,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Café con latte art y pastel de limón"
+      },
+      {
+        "locale": "en",
+        "alt": "Coffee with latte art and a lemon pastry"
+      },
+      {
+        "locale": "de",
+        "alt": "Kaffee mit Latte Art und Zitronentörtchen"
+      },
+      {
+        "locale": "fr",
+        "alt": "Café avec latte art et pâtisserie au citron"
+      }
+    ]
+  },
+  {
+    "id": "beb09803-9020-5f93-92ff-beb13416023d",
+    "image_path": "/images/cafe/croissant-mantequilla.jpg",
+    "category": "breakfast",
+    "width": 1600,
+    "height": 1385,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Croissant grande de mantequilla"
+      },
+      {
+        "locale": "en",
+        "alt": "Large butter croissant"
+      },
+      {
+        "locale": "de",
+        "alt": "Großes Buttercroissant"
+      },
+      {
+        "locale": "fr",
+        "alt": "Grand croissant au beurre"
+      }
+    ]
+  },
+  {
+    "id": "5e761e60-d86f-5bce-8f51-65091282169e",
+    "image_path": "/images/cafe/tostada-tomate.jpg",
+    "category": "breakfast",
+    "width": 900,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Tostada con tomate"
+      },
+      {
+        "locale": "en",
+        "alt": "Toast with tomato"
+      },
+      {
+        "locale": "de",
+        "alt": "Toast mit Tomate"
+      },
+      {
+        "locale": "fr",
+        "alt": "Tartine à la tomate"
+      }
+    ]
+  }
+]

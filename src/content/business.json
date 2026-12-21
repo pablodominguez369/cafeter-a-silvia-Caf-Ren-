@@ -1,0 +1,79 @@
+{
+ "business": {
+  "name": "Café René",
+  "legal_name": "Santi & Pleven SL",
+  "tax_id": "B05621685",
+  "address_line": "Calle Nuestra Señora de Fátima, 9, bajo",
+  "postal_code": "09006",
+  "city": "Burgos",
+  "region": "Castilla y León",
+  "country_code": "ES",
+  "latitude": null,
+  "longitude": null,
+  "phone": "+34 649 58 20 77",
+  "whatsapp": "+34 649 58 20 77",
+  "email": "info.santi.pleven@gmail.com",
+  "instagram_url": "https://www.instagram.com/cafe.rene2026/",
+  "google_maps_url": null,
+  "google_review_url": null,
+  "price_range": "€"
+ },
+ "opening_hours": [
+  {
+   "id": "e225223a-f9dc-5bc0-98f9-b6b989310090",
+   "weekday": 1,
+   "opens_at": "09:30:00",
+   "closes_at": "22:30:00"
+  },
+  {
+   "id": "ccf89afe-cb82-5dde-8e17-2749e95a2ab8",
+   "weekday": 2,
+   "opens_at": "09:30:00",
+   "closes_at": "15:00:00"
+  },
+  {
+   "id": "2d4e96da-83ae-522b-ba69-24c94ac72f92",
+   "weekday": 3,
+   "opens_at": "09:30:00",
+   "closes_at": "22:30:00"
+  },
+  {
+   "id": "68751bbb-daed-5b2d-9ed7-a1680fdf9b04",
+   "weekday": 4,
+   "opens_at": "09:30:00",
+   "closes_at": "22:30:00"
+  },
+  {
+   "id": "a3cc3ff0-1d22-5546-b058-0e8106331cb5",
+   "weekday": 5,
+   "opens_at": "09:30:00",
+   "closes_at": "22:30:00"
+  },
+  {
+   "id": "640acf04-3489-50f3-8d81-10bebe9dea9b",
+   "weekday": 6,
+   "opens_at": "09:30:00",
+   "closes_at": "22:30:00"
+  },
+  {
+   "id": "a45975b9-585e-5c31-a206-6c20c351301d",
+   "weekday": 7,
+   "opens_at": "10:00:00",
+   "closes_at": "15:30:00"
+  }
+ ],
+ "booking": {
+  "is_enabled": true,
+  "auto_confirm": false,
+  "duration_minutes": 90,
+  "min_party_size": 1,
+  "max_party_size": 10,
+  "min_advance_minutes": 120,
+  "max_advance_days": 60,
+  "cancellation_cutoff_minutes": 120,
+  "owner_notification_email": "info.santi.pleven@gmail.com",
+  "capacity": 45,
+  "slot_interval_minutes": 30,
+  "last_arrival_before_close_minutes": 60
+ }
+}

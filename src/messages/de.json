@@ -1,0 +1,424 @@
+{
+  "Meta": {
+    "siteName": "Café René",
+    "defaultTitle": "Café René · Café, Konditorei und Bäckerei in Burgos",
+    "defaultDescription": "Café René, Café, Konditorei und Bäckerei mit Pariser Flair in Burgos. Frühstück ab 3,20 €, französische und italienische Patisserie, Torten und Herzhaftes. Calle Nuestra Señora de Fátima, 9.",
+    "homeTitle": "Café René · Café, Konditorei und Bäckerei in Burgos",
+    "homeDescription": "Café mit Pariser Flair in Burgos: Frühstück ab 3,20 €, Kaffee, französische Patisserie, Torten und belegte Brötchen. Feiern und Online-Reservierung.",
+    "menuTitle": "Speisekarte · Kaffee, Frühstück und Konditorei",
+    "menuDescription": "Speisekarte und Preise im Café René in Burgos: Kaffee, heiße Schokolade, Tee, Frühstück und Toasts, Gebäck, französische und italienische Patisserie, Torten, Brötchen und Bocadillos.",
+    "breakfastTitle": "Frühstück und Brunch in Burgos",
+    "breakfastDescription": "Frühstück ab 3,20 € im Café René, Burgos: Kaffee, Croissant oder Toast und Orangensaft, Gebäck und französische Patisserie.",
+    "reservationsTitle": "Tisch reservieren",
+    "reservationsDescription": "Reservieren Sie Ihren Tisch im Café René, Burgos. Datum, Uhrzeit und Personenzahl wählen und Bestätigung per E-Mail erhalten.",
+    "manageTitle": "Meine Reservierung verwalten",
+    "galleryTitle": "Galerie",
+    "galleryDescription": "Fotos des Café René in Burgos: das Café, unser Kaffee, Frühstück und Konditorei.",
+    "contactTitle": "Kontakt und Anfahrt",
+    "contactDescription": "Adresse, Telefon, WhatsApp, Öffnungszeiten und Anfahrt zum Café René in Burgos.",
+    "faqTitle": "Häufige Fragen",
+    "faqDescription": "Antworten zu Reservierungen, Speisekarte, Öffnungszeiten und Lage des Café René in Burgos.",
+    "privacyTitle": "Datenschutzerklärung",
+    "cookiesTitle": "Cookie-Richtlinie",
+    "legalTitle": "Impressum",
+    "notFoundTitle": "Seite nicht gefunden"
+  },
+  "Nav": {
+    "home": "Start",
+    "menu": "Speisekarte",
+    "breakfast": "Frühstück & Brunch",
+    "reservations": "Reservierung",
+    "gallery": "Galerie",
+    "contact": "Kontakt",
+    "faq": "Häufige Fragen",
+    "privacy": "Datenschutz",
+    "cookies": "Cookies",
+    "legal": "Impressum",
+    "bookTable": "Tisch reservieren",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "skipToContent": "Zum Inhalt springen",
+    "mainNavigation": "Hauptnavigation"
+  },
+  "Common": {
+    "viewMenu": "Speisekarte ansehen",
+    "bookTable": "Tisch reservieren",
+    "learnMore": "Mehr entdecken",
+    "call": "Anrufen",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "directions": "Route planen",
+    "email": "E-Mail",
+    "close": "Schließen",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "loading": "Wird geladen…",
+    "comingSoon": "Demnächst",
+    "pendingInfo": "Informationen folgen in Kürze.",
+    "demoBadge": "Demo",
+    "demoNotice": "Demo-Inhalt: nicht Teil der echten Speisekarte.",
+    "providedPhoto": "Foto des Café René",
+    "logoAlt": "Logo des Café René",
+    "tagline": "Café, Konditorei und Bäckerei"
+  },
+  "Header": {
+    "brandLine": "Burgos"
+  },
+  "Footer": {
+    "about": "Café, Konditorei und Bäckerei mit Pariser Flair in Burgos.",
+    "visit": "Besuchen Sie uns",
+    "hours": "Öffnungszeiten",
+    "explore": "Entdecken",
+    "legal": "Rechtliches",
+    "follow": "Folgen Sie uns",
+    "rights": "Alle Rechte vorbehalten.",
+    "cookieSettings": "Cookie-Einstellungen",
+    "admin": "Zugang für Inhaber"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Burgos · Ab dem ersten Kaffee",
+      "title": "Café, Konditorei und Bäckerei mit Pariser Seele",
+      "subtitle": "Frühstück ab 3,20 €, französische und italienische Patisserie und etwas Herzhaftes, in einer gemütlichen Ecke von Burgos.",
+      "scroll": "Entdecken"
+    },
+    "intro": {
+      "eyebrow": "Unsere Geschichte",
+      "title": "Eine Liebesgeschichte zwischen Burgos und Paris",
+      "body": "Das Café René entstand aus einer wahren Liebesgeschichte: der einer Frau aus Burgos mit bulgarischen Wurzeln und eines Parisers mit chilenischen Wurzeln, der ein Leben von mehr als 25 Jahren hinter sich ließ, um in Burgos zu leben. Aus dieser Begegnung entstand dieser Ort, an dem Kaffee, französische Patisserie und Herzlichkeit zusammenkommen.",
+      "signature": "Café René"
+    },
+    "featured": {
+      "eyebrow": "Aus unserer Karte",
+      "title": "Empfehlungen",
+      "empty": "Hier sehen Sie bald unsere empfohlenen Produkte.",
+      "cta": "Gesamte Speisekarte ansehen"
+    },
+    "breakfast": {
+      "eyebrow": "Am Morgen",
+      "title": "Frühstück",
+      "body": "Kaffee, Croissant und kleiner Orangensaft oder Kaffee, Toast mit Tomate und Saft für 3,20 €. Und viele weitere Kombinationen.",
+      "cta": "Frühstück ansehen"
+    },
+    "patisserie": {
+      "eyebrow": "Unsere Vitrine",
+      "title": "Konditorei für Auge und Gaumen",
+      "body": "Französische Törtchen (Mango, Mandarine, Erdnuss, Pistazie und viele mehr), Torten pro Stück und italienisches Gebäck. Schauen Sie an der Vitrine vorbei.",
+      "videoLabel": "Video der Konditorei-Vitrine des Café René"
+    },
+    "promotion": {
+      "eyebrow": "Angebot",
+      "validUntil": "Gültig bis {date}",
+      "validFrom": "Ab {date}"
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Momente im Café René",
+      "cta": "Galerie ansehen"
+    },
+    "reviews": {
+      "eyebrow": "Bewertungen",
+      "title": "Was unsere Gäste sagen",
+      "verified": "Bewertung veröffentlicht auf {source}",
+      "empty": "Waren Sie schon bei uns? Ihre Meinung hilft uns, besser zu werden.",
+      "leaveReview": "Bewertung auf Google schreiben",
+      "readOn": "Auf {source} ansehen"
+    },
+    "instagram": {
+      "eyebrow": "Instagram",
+      "title": "Folgen Sie uns auf Instagram",
+      "body": "Neues aus der Vitrine, besondere Frühstücke und der Alltag im Café René.",
+      "cta": "Instagram-Profil ansehen",
+      "pending": "Unser Instagram-Profil ist bald verfügbar."
+    },
+    "location": {
+      "eyebrow": "Besuchen Sie uns",
+      "title": "Wir freuen uns auf Sie in Burgos"
+    },
+    "reserveBand": {
+      "title": "Reservieren Sie Ihren Tisch",
+      "body": "Tag, Uhrzeit und Personenzahl in weniger als einer Minute wählen."
+    },
+    "savory": {
+      "eyebrow": "Zu jeder Tageszeit",
+      "title": "Etwas Herzhaftes",
+      "body": "Belegte Brötchen und Bocadillos, Toasts mit Ibérico-Schinken, Tortilla, Kroketten und Patatas bravas für alle, die es herzhaft mögen.",
+      "cta": "Zur Speisekarte"
+    },
+    "events": {
+      "eyebrow": "Feiern",
+      "title": "Feiern Sie mit uns",
+      "body": "Im Café René finden Geburtstage, Events, Besprechungen und Treffen statt. Erzählen Sie uns von Ihrer Idee, wir bereiten alles gemeinsam vor.",
+      "cta": "Kontakt"
+    }
+  },
+  "Menu": {
+    "eyebrow": "Speisekarte",
+    "title": "Unsere Speisekarte",
+    "intro": "Kaffee, Frühstück, französische und italienische Patisserie, Torten und Herzhaftes. Filtern Sie nach Kategorie.",
+    "all": "Alle",
+    "filterLabel": "Nach Kategorie filtern",
+    "unavailable": "Vorübergehend ausverkauft",
+    "featured": "Empfehlung",
+    "pricePending": "Preis auf Anfrage",
+    "empty": "Wir bereiten unsere Online-Speisekarte vor. Sie ist hier bald verfügbar.",
+    "emptyCategory": "In dieser Kategorie gibt es noch keine Produkte.",
+    "allergensTitle": "Allergene",
+    "allergensNotice": "Bei Lebensmittelallergien oder -unverträglichkeiten sprechen Sie uns bitte vor der Bestellung an. Informationen zu Allergenen sind verfügbar.",
+    "vatNotice": "Preise in Euro inkl. MwSt.",
+    "count": "{count, plural, =0 {Keine Produkte} one {# Produkt} other {# Produkte}}"
+  },
+  "Allergens": {
+    "gluten": "Gluten",
+    "crustaceans": "Krebstiere",
+    "eggs": "Eier",
+    "fish": "Fisch",
+    "peanuts": "Erdnüsse",
+    "soy": "Soja",
+    "milk": "Milch",
+    "nuts": "Schalenfrüchte",
+    "celery": "Sellerie",
+    "mustard": "Senf",
+    "sesame": "Sesam",
+    "sulphites": "Sulfite",
+    "lupin": "Lupinen",
+    "molluscs": "Weichtiere"
+  },
+  "Breakfast": {
+    "eyebrow": "Frühstück & Brunch",
+    "title": "Der Morgen ohne Eile",
+    "intro": "Komplettes Frühstück ab 3,20 €, Toasts, Gebäck und französische Patisserie: Im Café René genießt man den Morgen in Ruhe.",
+    "custom": {
+      "title": "Frühstück nach Wunsch",
+      "body": "Kombinieren Sie Ihren Lieblingskaffee, einen Café brûlé oder einen Matcha Latte mit allem, worauf Sie Lust haben."
+    },
+    "ctaTitle": "Lust bekommen?",
+    "ctaBody": "Sehen Sie sich die ganze Speisekarte an oder reservieren Sie Ihren Tisch für Frühstück oder Brunch.",
+    "photoNote": "Fotos aus dem Café.",
+    "combos": {
+      "title": "Frühstück für 3,20 €",
+      "body": "Kaffee, Croissant und kleiner Orangensaft oder Kaffee, Toast mit Tomate und kleiner Orangensaft. Und viele weitere Kombinationen."
+    },
+    "toasts": {
+      "title": "Toasts",
+      "body": "Mit Tomate und Olivenöl, Marmelade und Butter, Käse und Speck, Schinken mit Tomate oder Avocado oder mit Ibérico-Schinken."
+    },
+    "savory": {
+      "title": "Brötchen und Bocadillos",
+      "body": "Belegte Brötchen, Bocadillos, Empanadas und Tortilla für alle, die den Tag gern herzhaft beginnen."
+    },
+    "patisserie": {
+      "title": "Französische Patisserie",
+      "body": "Buttercroissants, Éclairs, Nutella-Fondant und französische Törtchen für den kleinen Genuss."
+    }
+  },
+  "Reservations": {
+    "eyebrow": "Reservierung",
+    "title": "Reservieren Sie Ihren Tisch",
+    "intro": "Wählen Sie Datum, Uhrzeit und Personenzahl. Wir prüfen die Verfügbarkeit in Echtzeit.",
+    "disabledTitle": "Online-Reservierung in Kürze",
+    "disabledBody": "Wir richten die Online-Reservierung gerade ein. Bis dahin kontaktieren Sie uns bitte direkt.",
+    "steps": {
+      "when": "Wann",
+      "details": "Ihre Daten",
+      "done": "Fertig"
+    },
+    "form": {
+      "date": "Datum",
+      "time": "Uhrzeit",
+      "party": "Personen",
+      "partyOption": "{count, plural, one {# Person} other {# Personen}}",
+      "name": "Vor- und Nachname",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "phoneHint": "Mit Ländervorwahl, wenn es keine spanische Nummer ist (z. B. +49…)",
+      "notes": "Anmerkungen (optional)",
+      "notesHint": "Allergien, Hochstuhl, besonderer Anlass…",
+      "privacy": "Ich habe die <link>Datenschutzerklärung</link> gelesen und akzeptiere sie. Meine Daten werden nur zur Verwaltung dieser Reservierung verwendet.",
+      "submit": "Reservierung anfragen",
+      "submitting": "Wird gesendet…",
+      "chooseDate": "Wählen Sie ein Datum, um freie Uhrzeiten zu sehen",
+      "noSlots": "An diesem Tag sind für {count, plural, one {# Person} other {# Personen}} keine Uhrzeiten mehr frei. Bitte wählen Sie ein anderes Datum.",
+      "loadingSlots": "Freie Uhrzeiten werden gesucht…",
+      "back": "Zurück",
+      "continue": "Weiter",
+      "summary": "{date} · {time} · {count, plural, one {# Person} other {# Personen}}",
+      "honeypot": "Dieses Feld bitte nicht ausfüllen"
+    },
+    "errors": {
+      "required": "Dieses Feld ist erforderlich.",
+      "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "invalidPhone": "Bitte geben Sie eine gültige Telefonnummer ein.",
+      "invalidName": "Bitte geben Sie Ihren Namen ein (mindestens 2 Zeichen).",
+      "privacy": "Sie müssen die Datenschutzerklärung akzeptieren.",
+      "booking_disabled": "Die Online-Reservierung ist derzeit nicht verfügbar.",
+      "invalid_party_size": "Diese Personenzahl kann nicht online reserviert werden.",
+      "too_soon": "Diese Uhrzeit kann nicht mehr online reserviert werden. Bitte wählen Sie eine spätere.",
+      "too_far": "Für dieses Datum sind noch keine Reservierungen möglich.",
+      "closed": "An diesem Tag haben wir geschlossen.",
+      "outside_hours": "Die gewählte Uhrzeit liegt außerhalb der Reservierungszeiten.",
+      "blocked": "Dieser Zeitraum ist für Reservierungen nicht verfügbar.",
+      "full": "Diese Uhrzeit ist leider gerade ausgebucht. Bitte wählen Sie eine andere.",
+      "duplicate": "Sie haben bereits eine aktive Reservierung zu dieser Zeit.",
+      "rate_limited": "Zu viele Anfragen. Bitte versuchen Sie es in einigen Minuten erneut.",
+      "spam": "Die Anfrage konnte nicht verarbeitet werden. Bitte versuchen Sie es erneut.",
+      "not_found": "Die Reservierung wurde nicht gefunden. Bitte prüfen Sie den Link in der E-Mail.",
+      "too_late": "Eine Online-Änderung oder -Stornierung ist nicht mehr möglich. Bitte kontaktieren Sie uns.",
+      "already_cancelled": "Diese Reservierung war bereits storniert.",
+      "generic": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut."
+    },
+    "success": {
+      "pendingTitle": "Anfrage erhalten!",
+      "pendingBody": "Ihre Reservierung wartet auf Bestätigung. Wir prüfen sie so schnell wie möglich.",
+      "confirmedTitle": "Reservierung bestätigt!",
+      "confirmedBody": "Wir freuen uns auf Sie.",
+      "replayedTitle": "Ihre Anfrage liegt uns bereits vor",
+      "replayedBody": "Ihre Reservierung war bereits registriert. Die Details finden Sie in Ihrer E-Mail.",
+      "code": "Reservierungscode",
+      "manage": "Meine Reservierung verwalten",
+      "emailNote": "Bewahren Sie die E-Mail auf: Sie enthält einen persönlichen Link zum Ändern oder Stornieren.",
+      "emailSent": "Die Details haben wir an {email} gesendet.",
+      "emailNotSent": "Wir konnten Ihnen die Bestätigungs-E-Mail nicht senden. Bitte notieren Sie den Code und speichern Sie den Verwaltungslink auf dieser Seite."
+    },
+    "status": {
+      "pending": "Bestätigung ausstehend",
+      "confirmed": "Bestätigt",
+      "rejected": "Nicht verfügbar",
+      "cancelled": "Storniert"
+    },
+    "contactAlternative": "Möchten Sie lieber mit uns sprechen?",
+    "groupsNote": "Für größere Gruppen kontaktieren Sie uns bitte direkt.",
+    "preview": {
+      "notice": "Vorschau: Sie können den gesamten Reservierungsablauf testen, es wird jedoch nichts gespeichert oder gesendet.",
+      "title": "So wird Ihre Reservierung funktionieren",
+      "body": "Auf der veröffentlichten Website würde diese Anfrage an das Café René gehen und bis zur Bestätigung ausstehend bleiben. Sie würden eine E-Mail mit den Details und einem Link zum Ändern oder Stornieren erhalten. In dieser Vorschau wurde nichts gesendet.",
+      "again": "Weitere Reservierung testen"
+    }
+  },
+  "Manage": {
+    "title": "Ihre Reservierung",
+    "intro": "Reservierung ansehen, ändern oder stornieren.",
+    "missingToken": "Bitte öffnen Sie diese Seite über den Link aus unserer E-Mail.",
+    "details": "Details",
+    "status": "Status",
+    "date": "Datum",
+    "time": "Uhrzeit",
+    "party": "Personen",
+    "name": "Name",
+    "code": "Code",
+    "modify": "Reservierung ändern",
+    "cancel": "Reservierung stornieren",
+    "cancelConfirm": "Möchten Sie Ihre Reservierung wirklich stornieren? Dies kann nicht rückgängig gemacht werden.",
+    "cancelYes": "Ja, stornieren",
+    "cancelNo": "Nein, behalten",
+    "cancelled": "Ihre Reservierung wurde storniert.",
+    "modified": "Reservierung aktualisiert.",
+    "modifiedPending": "Reservierung aktualisiert. Die Änderung wartet auf Bestätigung.",
+    "save": "Änderungen speichern",
+    "cannotChange": "Diese Reservierung kann nicht mehr online geändert werden.",
+    "cutoff": "Online-Änderungen und Stornierungen sind bis {hours, plural, one {# Stunde} other {# Stunden}} vorher möglich.",
+    "emailSent": "Wir haben Ihnen die Details per E-Mail gesendet."
+  },
+  "Gallery": {
+    "eyebrow": "Galerie",
+    "title": "Galerie",
+    "intro": "Das Café, unser Kaffee und die Konditorei-Vitrine.",
+    "all": "Alle",
+    "categories": {
+      "interior": "Innenraum",
+      "terrace": "Terrasse",
+      "products": "Konditorei",
+      "drinks": "Getränke",
+      "breakfast": "Frühstück",
+      "brunch": "Brunch"
+    },
+    "empty": "Weitere Fotos folgen in Kürze.",
+    "open": "Bild vergrößern: {alt}",
+    "counter": "{current} von {total}"
+  },
+  "Contact": {
+    "eyebrow": "Kontakt",
+    "title": "Kontakt und Lage",
+    "intro": "Sie finden uns in der Calle Nuestra Señora de Fátima, 9, in Burgos. Rufen Sie an, schreiben Sie per WhatsApp oder besuchen Sie uns.",
+    "address": "Adresse",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp",
+    "email": "E-Mail",
+    "instagram": "Instagram",
+    "hours": "Öffnungszeiten",
+    "closed": "Geschlossen",
+    "directions": "Anfahrt",
+    "directionsBody": "Calle Nuestra Señora de Fátima, 9, Erdgeschoss, 09006 Burgos, Spanien.",
+    "accessibility": "Barrierefreiheit",
+    "accessibilityBody": "Das Café ist für Rollstuhlfahrer zugänglich.",
+    "parking": "Parken",
+    "parkingBody": "Kostenlose Parkplätze bei den Supermärkten Aldi und Lupa, etwa 20–30 Meter entfernt.",
+    "map": "Karte",
+    "mapConsentTitle": "Google-Karte",
+    "mapConsentBody": "Für die interaktive Karte werden Inhalte von Google geladen, die eigene Cookies verwenden können.",
+    "mapConsentButton": "Karte laden",
+    "mapOpen": "In Google Maps öffnen",
+    "mapPending": "Die Karte ist verfügbar, sobald die Adresse bestätigt ist.",
+    "hoursPending": "Öffnungszeiten folgen in Kürze."
+  },
+  "Faq": {
+    "eyebrow": "Hilfe",
+    "title": "Häufige Fragen",
+    "intro": "Wenn Sie keine Antwort finden, kontaktieren Sie uns bitte.",
+    "empty": "Wir veröffentlichen die häufigsten Fragen in Kürze.",
+    "topics": {
+      "general": "Allgemein",
+      "reservations": "Reservierungen",
+      "menu": "Speisekarte",
+      "hours": "Öffnungszeiten",
+      "location": "Lage"
+    },
+    "stillQuestions": "Haben Sie eine andere Frage?"
+  },
+  "Days": {
+    "1": "Montag",
+    "2": "Dienstag",
+    "3": "Mittwoch",
+    "4": "Donnerstag",
+    "5": "Freitag",
+    "6": "Samstag",
+    "7": "Sonntag"
+  },
+  "Consent": {
+    "title": "Ihre Privatsphäre",
+    "body": "Wir verwenden nur, was für die Funktion der Website nötig ist. Mit Ihrer Erlaubnis laden wir externe Inhalte wie Google Maps, die Cookies von Drittanbietern verwenden können.",
+    "acceptAll": "Alle akzeptieren",
+    "rejectAll": "Nur notwendige",
+    "configure": "Einstellungen",
+    "save": "Einstellungen speichern",
+    "necessaryTitle": "Notwendig",
+    "necessaryBody": "Unverzichtbar für die Funktion der Website und des privaten Bereichs. Immer aktiv.",
+    "externalTitle": "Externe Inhalte",
+    "externalBody": "Interaktive Karte von Google Maps. Google kann beim Laden eigene Cookies setzen.",
+    "alwaysOn": "Immer aktiv",
+    "policyLink": "Mehr dazu in der Cookie-Richtlinie"
+  },
+  "Legal": {
+    "reviewNotice": "Text vor der endgültigen Veröffentlichung rechtlich zu prüfen und mit den Daten des Inhabers zu vervollständigen.",
+    "pendingData": "[Ausstehend: {field}]",
+    "fields": {
+      "legalName": "Firma oder Name des Inhabers",
+      "taxId": "Steuernummer (NIF/CIF)",
+      "address": "Anschrift",
+      "email": "Kontakt-E-Mail",
+      "registry": "Registerangaben, falls zutreffend"
+    },
+    "lastUpdated": "Zuletzt aktualisiert: {date}"
+  },
+  "NotFound": {
+    "title": "Diese Seite wurde nicht gefunden",
+    "body": "Möglicherweise hat sich der Link geändert. Zurück zur Startseite oder zur Speisekarte.",
+    "home": "Zur Startseite"
+  },
+  "Error": {
+    "title": "Etwas ist schiefgelaufen",
+    "body": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+    "retry": "Erneut versuchen"
+  }
+}
