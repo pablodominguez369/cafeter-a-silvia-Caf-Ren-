@@ -17,18 +17,18 @@ export async function getContentOverrides(locale: string): Promise<Record<string
 export const SITE_IMAGE_SLOTS = {
   "home.hero": "/images/cafe/interior-salon-hero.jpg",
   "home.intro": "/images/cafe/latte-art-corazon.jpg",
-  "home.breakfast": "/images/cafe/croissant-mantequilla.jpg",
+  "home.breakfast": "/images/cafe/croissants.jpg",
   "home.savory": "/images/cafe/tostada-tomate.jpg",
   "home.patisserie": "/images/cafe/pastel-mango-eiffel.jpg",
   "home.events": "/images/cafe/local-sofas.jpg",
-  "breakfast.hero": "/images/cafe/matcha-latte.jpg",
+  "breakfast.hero": "/images/cafe/latte-art-limon.jpg",
   "breakfast.combos": "/images/cafe/croissant-mantequilla.jpg",
-  "breakfast.custom": "/images/cafe/cafe-brule.jpg",
+  "breakfast.custom": "/images/cafe/latte-art-vitrina.jpg",
   "breakfast.toasts": "/images/cafe/tostada-tomate.jpg",
-  "breakfast.savory": "/images/cafe/local-ventanal.jpg",
+  "breakfast.savory": "/images/cafe/local-sofas.jpg",
   "breakfast.patisserie": "/images/cafe/eclair.jpg",
-  "contact.hero": "/images/cafe/local-entrada.jpg",
-  "reservations.aside": "/images/cafe/local-salon.jpg",
+  "contact.hero": "/images/cafe/interior-barra.jpg",
+  "reservations.aside": "/images/cafe/interior-salon-hero.jpg",
 } as const;
 
 export type SiteImageSlot = keyof typeof SITE_IMAGE_SLOTS;

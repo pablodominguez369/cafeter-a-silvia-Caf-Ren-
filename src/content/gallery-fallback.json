@@ -25,6 +25,31 @@
     ]
   },
   {
+    "id": "86c645f3-05e9-5aab-945a-b750e215e8ad",
+    "image_path": "/images/cafe/pastel-mango-eiffel.jpg",
+    "category": "products",
+    "width": 1200,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Pastel francés de mango junto a la torre Eiffel decorativa"
+      },
+      {
+        "locale": "en",
+        "alt": "Mango French pastry by the decorative Eiffel Tower"
+      },
+      {
+        "locale": "de",
+        "alt": "Französisches Mango-Törtchen am dekorativen Eiffelturm"
+      },
+      {
+        "locale": "fr",
+        "alt": "Pâtisserie à la mangue près de la tour Eiffel décorative"
+      }
+    ]
+  },
+  {
     "id": "3110cabf-0d8e-4ae0-b7a9-5eec60010c00",
     "image_path": "/images/cafe/interior-barra.jpg",
     "category": "interior",
@@ -50,27 +75,52 @@
     ]
   },
   {
-    "id": "9835f148-7937-5e00-97ef-40ad4b54979e",
-    "image_path": "/images/cafe/local-salon-logo.jpg",
-    "category": "interior",
-    "width": 899,
-    "height": 1599,
+    "id": "34d71c5a-0997-47bc-a6d6-3ad1e173f2e6",
+    "image_path": "/images/cafe/latte-art-vitrina.jpg",
+    "category": "drinks",
+    "width": 1350,
+    "height": 1800,
     "gallery_image_translations": [
       {
         "locale": "es",
-        "alt": "Salón de Café René con el logotipo iluminado"
+        "alt": "Capuchino con latte art junto a la vitrina"
       },
       {
         "locale": "en",
-        "alt": "Café René dining room with the illuminated logo"
+        "alt": "Cappuccino with latte art by the display counter"
       },
       {
         "locale": "de",
-        "alt": "Gastraum des Café René mit beleuchtetem Logo"
+        "alt": "Cappuccino mit Latte Art an der Vitrine"
       },
       {
         "locale": "fr",
-        "alt": "Salle du Café René avec le logo lumineux"
+        "alt": "Cappuccino avec latte art près de la vitrine"
+      }
+    ]
+  },
+  {
+    "id": "8c4d6697-3fb7-527a-8e0b-337156005e25",
+    "image_path": "/images/cafe/eclair.jpg",
+    "category": "products",
+    "width": 900,
+    "height": 1600,
+    "gallery_image_translations": [
+      {
+        "locale": "es",
+        "alt": "Éclairs de café y chocolate"
+      },
+      {
+        "locale": "en",
+        "alt": "Coffee and chocolate éclairs"
+      },
+      {
+        "locale": "de",
+        "alt": "Éclairs mit Kaffee und Schokolade"
+      },
+      {
+        "locale": "fr",
+        "alt": "Éclairs au café et au chocolat"
       }
     ]
   },
@@ -96,31 +146,6 @@
       {
         "locale": "fr",
         "alt": "Coin canapés près de la baie vitrée"
-      }
-    ]
-  },
-  {
-    "id": "da53e420-a907-5e33-99a1-9894ae296641",
-    "image_path": "/images/cafe/local-salon.jpg",
-    "category": "interior",
-    "width": 899,
-    "height": 1599,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Mesas y bancos tapizados del salón"
-      },
-      {
-        "locale": "en",
-        "alt": "Tables and upholstered benches in the dining room"
-      },
-      {
-        "locale": "de",
-        "alt": "Tische und gepolsterte Bänke im Gastraum"
-      },
-      {
-        "locale": "fr",
-        "alt": "Tables et banquettes de la salle"
       }
     ]
   },
@@ -275,56 +300,6 @@
     ]
   },
   {
-    "id": "c743170c-d2c5-4486-bf9f-0c17497ba6cd",
-    "image_path": "/images/cafe/vitrina-postres.jpg",
-    "category": "products",
-    "width": 1012,
-    "height": 936,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Vitrina de postres"
-      },
-      {
-        "locale": "en",
-        "alt": "Dessert display"
-      },
-      {
-        "locale": "de",
-        "alt": "Dessertvitrine"
-      },
-      {
-        "locale": "fr",
-        "alt": "Vitrine de desserts"
-      }
-    ]
-  },
-  {
-    "id": "86c645f3-05e9-5aab-945a-b750e215e8ad",
-    "image_path": "/images/cafe/pastel-mango-eiffel.jpg",
-    "category": "products",
-    "width": 1200,
-    "height": 1600,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Pastel francés de mango junto a la torre Eiffel decorativa"
-      },
-      {
-        "locale": "en",
-        "alt": "Mango French pastry by the decorative Eiffel Tower"
-      },
-      {
-        "locale": "de",
-        "alt": "Französisches Mango-Törtchen am dekorativen Eiffelturm"
-      },
-      {
-        "locale": "fr",
-        "alt": "Pâtisserie à la mangue près de la tour Eiffel décorative"
-      }
-    ]
-  },
-  {
     "id": "3a203f5b-058f-551d-9684-8a6527aa5195",
     "image_path": "/images/cafe/pasteles-franceses-trio.jpg",
     "category": "products",
@@ -396,31 +371,6 @@
       {
         "locale": "fr",
         "alt": "Pâtisserie Amour en forme de cœur"
-      }
-    ]
-  },
-  {
-    "id": "8c4d6697-3fb7-527a-8e0b-337156005e25",
-    "image_path": "/images/cafe/eclair.jpg",
-    "category": "products",
-    "width": 900,
-    "height": 1600,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Éclairs de café y chocolate"
-      },
-      {
-        "locale": "en",
-        "alt": "Coffee and chocolate éclairs"
-      },
-      {
-        "locale": "de",
-        "alt": "Éclairs mit Kaffee und Schokolade"
-      },
-      {
-        "locale": "fr",
-        "alt": "Éclairs au café et au chocolat"
       }
     ]
   },
@@ -675,56 +625,6 @@
     ]
   },
   {
-    "id": "34d71c5a-0997-47bc-a6d6-3ad1e173f2e6",
-    "image_path": "/images/cafe/latte-art-vitrina.jpg",
-    "category": "drinks",
-    "width": 1350,
-    "height": 1800,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Capuchino con latte art junto a la vitrina"
-      },
-      {
-        "locale": "en",
-        "alt": "Cappuccino with latte art by the display counter"
-      },
-      {
-        "locale": "de",
-        "alt": "Cappuccino mit Latte Art an der Vitrine"
-      },
-      {
-        "locale": "fr",
-        "alt": "Cappuccino avec latte art près de la vitrine"
-      }
-    ]
-  },
-  {
-    "id": "57d936a1-3a9b-4f2d-bb2d-e58e8a5ac6d8",
-    "image_path": "/images/cafe/capuchino-canela.jpg",
-    "category": "drinks",
-    "width": 1200,
-    "height": 1600,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Capuchino con canela"
-      },
-      {
-        "locale": "en",
-        "alt": "Cappuccino with cinnamon"
-      },
-      {
-        "locale": "de",
-        "alt": "Cappuccino mit Zimt"
-      },
-      {
-        "locale": "fr",
-        "alt": "Cappuccino à la cannelle"
-      }
-    ]
-  },
-  {
     "id": "5f079344-5874-5531-b738-94db83c612ed",
     "image_path": "/images/cafe/cafe-brule.jpg",
     "category": "drinks",
@@ -746,56 +646,6 @@
       {
         "locale": "fr",
         "alt": "Café brûlé"
-      }
-    ]
-  },
-  {
-    "id": "dbfbe62f-9c64-5e45-9318-33cce8f1710a",
-    "image_path": "/images/cafe/cafe-brule-taza.jpg",
-    "category": "drinks",
-    "width": 1200,
-    "height": 1600,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Café brulé en taza"
-      },
-      {
-        "locale": "en",
-        "alt": "Café brûlé in a cup"
-      },
-      {
-        "locale": "de",
-        "alt": "Café brûlé in der Tasse"
-      },
-      {
-        "locale": "fr",
-        "alt": "Café brûlé en tasse"
-      }
-    ]
-  },
-  {
-    "id": "99842428-4b36-5828-bf17-29aa3cd34163",
-    "image_path": "/images/cafe/matcha-latte.jpg",
-    "category": "drinks",
-    "width": 1200,
-    "height": 1600,
-    "gallery_image_translations": [
-      {
-        "locale": "es",
-        "alt": "Matcha latte"
-      },
-      {
-        "locale": "en",
-        "alt": "Matcha latte"
-      },
-      {
-        "locale": "de",
-        "alt": "Matcha Latte"
-      },
-      {
-        "locale": "fr",
-        "alt": "Matcha latte"
       }
     ]
   },
